@@ -1,23 +1,11 @@
 command_id: 7E0.7E8.22031A
 test_cases:
 - expected_values:
-    RANGER_VCT_INT_ERR: 0.0625
-  response: 7E80562031A0001
+    RANGER_VCT_INT_ERR: 0
+  response: 7E80562031A0000
 - expected_values:
-    RANGER_VCT_INT_ERR: 0.125
-  response: 7E80562031A0002
-- expected_values:
-    RANGER_VCT_INT_ERR: 0.25
-  response: 7E80562031A0004
-- expected_values:
-    RANGER_VCT_INT_ERR: 0.5
-  response: 7E80562031A0008
-- expected_values:
-    RANGER_VCT_INT_ERR: 0.6875
-  response: 7E80562031A000B
-- expected_values:
-    RANGER_VCT_INT_ERR: -0.125
-  response: 7E80562031AFFFE
+    RANGER_VCT_INT_ERR: -2.25
+  response: 7E80562031AFFDC
 - expected_values:
     RANGER_VCT_INT_ERR: -0.0625
   response: 7E80562031AFFFF

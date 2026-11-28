@@ -1,6 +1,12 @@
 command_id: 7E0.7E8.220353
 test_cases:
 - expected_values:
+    RANGER_BARO: 14.24836
+  response: '7E8056203530189'
+- expected_values:
+    RANGER_BARO: 14.28462
+  response: 7E805620353018A
+- expected_values:
     RANGER_BARO: 14.35713
   response: 7E805620353018C
 - expected_values:

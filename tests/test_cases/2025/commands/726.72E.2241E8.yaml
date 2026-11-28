@@ -15,3 +15,15 @@ test_cases:
 - expected_values:
     RANGER_VEH_BAT_B_V: 14.7
   response: 72E046241E8AE
+- expected_values:
+    RANGER_VEH_BAT_B_V: 14.8
+  response: 72E046241E8B0
+- expected_values:
+    RANGER_VEH_BAT_B_V: 14.85
+  response: 72E046241E8B1
+- expected_values:
+    RANGER_VEH_BAT_B_V: 14.9
+  response: 72E046241E8B2
+- expected_values:
+    RANGER_VEH_BAT_B_V: 14.95
+  response: 72E046241E8B3

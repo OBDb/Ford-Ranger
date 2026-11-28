@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     RANGER_BAT_QUIESCENT: 52
   response: '72E056240250838'
+- expected_values:
+    RANGER_BAT_QUIESCENT: 57
+  response: '72E056240250842'

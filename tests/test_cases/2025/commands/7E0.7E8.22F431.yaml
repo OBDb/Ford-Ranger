@@ -12,3 +12,12 @@ test_cases:
 - expected_values:
     RANGER_DIST_DTC_CLR: 10519
   response: 7E80562F4312917
+- expected_values:
+    RANGER_DIST_DTC_CLR: 10520
+  response: 7E80562F4312918
+- expected_values:
+    RANGER_DIST_DTC_CLR: 10521
+  response: 7E80562F4312919
+- expected_values:
+    RANGER_DIST_DTC_CLR: 10522
+  response: 7E80562F431291A

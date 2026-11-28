@@ -1,11 +1,20 @@
 command_id: 7E0.7E8.22033C
 test_cases:
 - expected_values:
+    RANGER_TIP_V: 1.40625
+  response: 7E80562033C0120
+- expected_values:
+    RANGER_TIP_V: 1.41113
+  response: 7E80562033C0121
+- expected_values:
     RANGER_TIP_V: 1.41602
   response: 7E80562033C0122
 - expected_values:
     RANGER_TIP_V: 1.4209
   response: 7E80562033C0123
+- expected_values:
+    RANGER_TIP_V: 1.42578
+  response: 7E80562033C0124
 - expected_values:
     RANGER_TIP_V: 1.43066
   response: 7E80562033C0125
@@ -15,3 +24,9 @@ test_cases:
 - expected_values:
     RANGER_TIP_V: 1.44531
   response: 7E80562033C0128
+- expected_values:
+    RANGER_TIP_V: 1.49414
+  response: 7E80562033C0132
+- expected_values:
+    RANGER_TIP_V: 1.52832
+  response: 7E80562033C0139
