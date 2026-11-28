@@ -6,3 +6,18 @@ test_cases:
 - expected_values:
     RANGER_AAT_ALT: 20
   response: 7E80462057D78
+- expected_values:
+    RANGER_AAT_ALT: 24
+  response: 7E80462057D80
+- expected_values:
+    RANGER_AAT_ALT: 25
+  response: 7E80462057D82
+- expected_values:
+    RANGER_AAT_ALT: 26
+  response: 7E80462057D84
+- expected_values:
+    RANGER_AAT_ALT: 27
+  response: 7E80462057D86
+- expected_values:
+    RANGER_AAT_ALT: 28
+  response: 7E80462057D88

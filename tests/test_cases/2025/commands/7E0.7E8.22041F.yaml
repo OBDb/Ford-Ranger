@@ -15,3 +15,9 @@ test_cases:
 - expected_values:
     RANGER_LPFP_DES: 74.385
   response: 7E80462041FAB
+- expected_values:
+    RANGER_LPFP_DES: 79.605
+  response: 7E80462041FB7
+- expected_values:
+    RANGER_LPFP_DES: 97.875
+  response: 7E80462041FE1

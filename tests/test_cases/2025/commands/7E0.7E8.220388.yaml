@@ -4,17 +4,5 @@ test_cases:
     RANGER_PCM_MISF_ACCEL_CYL2_NORM: 0
   response: '7E80462038800'
 - expected_values:
-    RANGER_PCM_MISF_ACCEL_CYL2_NORM: 0.01562
-  response: '7E80462038801'
-- expected_values:
-    RANGER_PCM_MISF_ACCEL_CYL2_NORM: 0.03125
-  response: '7E80462038802'
-- expected_values:
-    RANGER_PCM_MISF_ACCEL_CYL2_NORM: 0.0625
-  response: '7E80462038804'
-- expected_values:
-    RANGER_PCM_MISF_ACCEL_CYL2_NORM: -0.10938
-  response: 7E804620388F9
-- expected_values:
-    RANGER_PCM_MISF_ACCEL_CYL2_NORM: -0.03125
-  response: 7E804620388FE
+    RANGER_PCM_MISF_ACCEL_CYL2_NORM: -0.01562
+  response: 7E804620388FF

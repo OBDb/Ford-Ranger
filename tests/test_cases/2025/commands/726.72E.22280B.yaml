@@ -6,6 +6,16 @@ test_cases:
     72E100C62280B3012A7
     72E21840569FFA64BCC
 - expected_values:
+    RANGER_TYRE_T: 20
+  response: |-
+    72E100C62280B6062C8
+    72E214702673C46DECC
+- expected_values:
+    RANGER_TYRE_T: 21
+  response: |-
+    72E100C62280B6062C8
+    72E214702713D46E1CC
+- expected_values:
     RANGER_TYRE_T: 31
   response: |-
     72E100C62280B6062C8
@@ -26,7 +36,12 @@ test_cases:
     72E100C62280B6062D9
     72E21DB0285334B85CC
 - expected_values:
-    RANGER_TYRE_T: 31
+    RANGER_TYRE_T: 26
   response: |-
     72E100C62280B606301
-    72E213D027147461BCC
+    72E213D0271424616CC
+- expected_values:
+    RANGER_TYRE_T: 19
+  response: |-
+    72E100C62280B606306
+    72E2108025D3B069BCC

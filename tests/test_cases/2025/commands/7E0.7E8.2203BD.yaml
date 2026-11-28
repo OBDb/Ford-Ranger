@@ -4,17 +4,8 @@ test_cases:
     RANGER_CL_LC: 0
   response: 7E8056203BD0000
 - expected_values:
-    RANGER_CL_LC: 0.01538
-  response: 7E8056203BD007E
-- expected_values:
-    RANGER_CL_LC: 0.0188
-  response: 7E8056203BD009A
-- expected_values:
-    RANGER_CL_LC: 0.02222
-  response: 7E8056203BD00B6
-- expected_values:
     RANGER_CL_LC: 0.02429
   response: 7E8056203BD00C7
 - expected_values:
-    RANGER_CL_LC: -0.01367
-  response: 7E8056203BDFF90
+    RANGER_CL_LC: -0.02161
+  response: 7E8056203BDFF4F

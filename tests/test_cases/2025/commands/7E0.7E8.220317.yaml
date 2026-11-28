@@ -4,6 +4,15 @@ test_cases:
     RANGER_VCT_EXH_DUTY: 0
   response: '7E8056203170000'
 - expected_values:
+    RANGER_VCT_EXH_DUTY: 31.35376
+  response: '7E8056203172822'
+- expected_values:
+    RANGER_VCT_EXH_DUTY: 34.71985
+  response: 7E8056203172C71
+- expected_values:
+    RANGER_VCT_EXH_DUTY: 35.83069
+  response: 7E8056203172DDD
+- expected_values:
     RANGER_VCT_EXH_DUTY: 35.87036
   response: 7E8056203172DEA
 - expected_values:

@@ -1,6 +1,12 @@
 command_id: 7E0.7E8.22F40F
 test_cases:
 - expected_values:
+    RANGER_IAT_ALT2: 21
+  response: 7E80462F40F3D
+- expected_values:
+    RANGER_IAT_ALT2: 22
+  response: 7E80462F40F3E
+- expected_values:
     RANGER_IAT_ALT2: 37
   response: 7E80462F40F4D
 - expected_values:

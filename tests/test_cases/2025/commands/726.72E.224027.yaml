@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     RANGER_12V_AGE: 9192
   response: 72E05624027017F
+- expected_values:
+    RANGER_12V_AGE: 9216
+  response: '72E056240270180'

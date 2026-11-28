@@ -7,8 +7,23 @@ test_cases:
     RANGER_PCM_CMD_TRANS_MAIN_LINE_P: 410
   response: 7E805621E1A00CD
 - expected_values:
+    RANGER_PCM_CMD_TRANS_MAIN_LINE_P: 450
+  response: 7E805621E1A00E1
+- expected_values:
+    RANGER_PCM_CMD_TRANS_MAIN_LINE_P: 504
+  response: 7E805621E1A00FC
+- expected_values:
     RANGER_PCM_CMD_TRANS_MAIN_LINE_P: 650
   response: 7E805621E1A0145
 - expected_values:
+    RANGER_PCM_CMD_TRANS_MAIN_LINE_P: 780
+  response: 7E805621E1A0186
+- expected_values:
+    RANGER_PCM_CMD_TRANS_MAIN_LINE_P: 964
+  response: 7E805621E1A01E2
+- expected_values:
     RANGER_PCM_CMD_TRANS_MAIN_LINE_P: 1150
   response: 7E805621E1A023F
+- expected_values:
+    RANGER_PCM_CMD_TRANS_MAIN_LINE_P: 1700
+  response: 7E805621E1A0352
