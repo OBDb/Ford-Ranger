@@ -1,6 +1,9 @@
 command_id: 726.72E.224025
 test_cases:
 - expected_values:
+    RANGER_BAT_QUIESCENT: 22
+  response: 72E0562402507FC
+- expected_values:
     RANGER_BAT_QUIESCENT: 24
   response: '72E056240250800'
 - expected_values:
@@ -8,6 +11,3 @@ test_cases:
   response: |-
     72E056240250842
     72E056240250842
-- expected_values:
-    RANGER_BAT_QUIESCENT: 59
-  response: '72E056240250846'
