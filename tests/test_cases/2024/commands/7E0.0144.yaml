@@ -284,5 +284,5 @@ test_cases:
     7E803410F3C
     7E804415E00BC
 - expected_values:
-    EQ_RAT: 1.17334
-  response: '7E80441449630'
+    EQ_RAT: 1.26093
+  response: 7E8044144A166
