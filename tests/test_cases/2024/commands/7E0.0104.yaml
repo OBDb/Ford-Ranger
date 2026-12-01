@@ -274,5 +274,5 @@ test_cases:
     7E806419D00360036
     7E80641A6000637AD
 - expected_values:
-    LOAD_PCT: 92.15686
-  response: 7E8034104EB
+    LOAD_PCT: 99.60784
+  response: 7E8034104FE
