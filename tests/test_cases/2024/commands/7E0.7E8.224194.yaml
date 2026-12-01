@@ -1,8 +1,8 @@
 command_id: 7E0.7E8.224194
 test_cases:
 - expected_values:
-    RANGER_DTE: 40.9
-  response: '7E8056241940199'
+    RANGER_DTE: 38.7
+  response: '7E8056241940183'
 - expected_values:
     RANGER_DTE: 179.3
   response: '7E8056241940701'
