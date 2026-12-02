@@ -7,5 +7,5 @@ test_cases:
     RUNTM: 494
   response: 7E804411F01EE
 - expected_values:
-    RUNTM: 525
-  response: 7E804411F020D
+    RUNTM: 512
+  response: 7E804411F0200
