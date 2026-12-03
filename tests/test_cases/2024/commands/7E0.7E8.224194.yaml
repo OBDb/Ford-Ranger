@@ -4,8 +4,8 @@ test_cases:
     RANGER_DTE: 38.7
   response: '7E8056241940183'
 - expected_values:
-    RANGER_DTE: 179.3
-  response: '7E8056241940701'
+    RANGER_DTE: 153.6
+  response: '7E8056241940600'
 - expected_values:
     RANGER_DTE: 204.7
   response: 7E80562419407FF
