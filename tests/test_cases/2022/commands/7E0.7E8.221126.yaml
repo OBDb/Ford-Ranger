@@ -4,11 +4,17 @@ test_cases:
     RANGER_ERT: 42
   response: 7E8046211262A
 - expected_values:
+    RANGER_ERT: 43
+  response: 7E8046211262B
+- expected_values:
     RANGER_ERT: 72
   response: '7E80462112648'
 - expected_values:
     RANGER_ERT: 102
   response: '7E80462112666'
+- expected_values:
+    RANGER_ERT: 128
+  response: '7E80462112680'
 - expected_values:
     RANGER_ERT: 132
   response: '7E80462112684'
