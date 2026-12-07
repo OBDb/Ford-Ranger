@@ -4,5 +4,5 @@ test_cases:
     RANGER_12V_V: 12
   response: 72E0462402A78
 - expected_values:
-    RANGER_12V_V: 14.9
-  response: 72E0462402AB2
+    RANGER_12V_V: 15
+  response: 72E0462402AB4
