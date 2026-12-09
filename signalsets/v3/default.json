@@ -32,19 +32,19 @@
   "signals": [
     {"id": "RANGER_TYRE_T", "path": "Tires", "fmt": {"bix": 48, "len": 8, "max": 215, "min": -40, "add": -40, "nullmax": 215, "unit": "celsius" }, "name": "Tire temperature"}
   ]},
-{ "hdr": "726", "rax": "72E", "cmd": {"22": "2813"}, "freq": 5, "dbgfilter": { "to": 2017, "from": 2027 },
+{ "hdr": "726", "rax": "72E", "cmd": {"22": "2813"}, "freq": 5, "filter": { "to": 2012, "from": 2015 }, "dbgfilter": { "to": 2017, "from": 2027 },
   "signals": [
     {"id": "RANGER_TP_FL", "path": "Tires", "fmt": { "len": 16, "max": 3276, "div": 20, "unit": "psi" }, "name": "Front left tire pressure", "suggestedMetric": "frontLeftTirePressure"}
   ]},
-{ "hdr": "726", "rax": "72E", "cmd": {"22": "2814"}, "freq": 5, "dbgfilter": { "to": 2017, "from": 2027 },
+{ "hdr": "726", "rax": "72E", "cmd": {"22": "2814"}, "freq": 5, "filter": { "to": 2012, "from": 2015 }, "dbgfilter": { "to": 2017, "from": 2027 },
   "signals": [
     {"id": "RANGER_TP_FR", "path": "Tires", "fmt": { "len": 16, "max": 3276, "div": 20, "unit": "psi" }, "name": "Front right tire pressure", "suggestedMetric": "frontRightTirePressure"}
   ]},
-{ "hdr": "726", "rax": "72E", "cmd": {"22": "2815"}, "freq": 5, "dbgfilter": { "to": 2017, "from": 2027 },
+{ "hdr": "726", "rax": "72E", "cmd": {"22": "2815"}, "freq": 5, "filter": { "to": 2012, "from": 2015 }, "dbgfilter": { "to": 2017, "from": 2027 },
   "signals": [
     {"id": "RANGER_TP_RR", "path": "Tires", "fmt": { "len": 16, "max": 3276, "div": 20, "unit": "psi" }, "name": "Rear right outer tire pressure", "suggestedMetric": "rearRightTirePressure"}
   ]},
-{ "hdr": "726", "rax": "72E", "cmd": {"22": "2816"}, "freq": 5, "dbgfilter": { "to": 2017, "from": 2027 },
+{ "hdr": "726", "rax": "72E", "cmd": {"22": "2816"}, "freq": 5, "filter": { "to": 2012, "from": 2015 }, "dbgfilter": { "to": 2017, "from": 2027 },
   "signals": [
     {"id": "RANGER_TP_RL", "path": "Tires", "fmt": { "len": 16, "max": 3276, "div": 20, "unit": "psi" }, "name": "Rear left outer tire pressure", "suggestedMetric": "rearLeftTirePressure"}
   ]},
@@ -72,7 +72,7 @@
   "signals": [
     {"id": "RANGER_12V_SOC", "path": "Battery", "fmt": { "len": 8, "max": 100, "unit": "percent" }, "name": "12V battery state of charge", "suggestedMetric": "starterBatteryStateOfCharge"}
   ]},
-{ "hdr": "726", "rax": "72E", "cmd": {"22": "4029"}, "freq": 5, "dbgfilter": { "to": 2019, "from": 2023 },
+{ "hdr": "726", "rax": "72E", "cmd": {"22": "4029"}, "freq": 5, "filter": { "to": 2022, "from": 2026 }, "dbgfilter": { "to": 2019 },
   "signals": [
     {"id": "RANGER_12V_T", "path": "Battery", "fmt": { "len": 8, "max": 100, "min": -40, "add": -40, "unit": "celsius" }, "name": "12V battery temperature"}
   ]},
