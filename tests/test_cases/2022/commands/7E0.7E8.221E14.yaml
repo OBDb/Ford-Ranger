@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.221E14
+test_cases:
+- expected_values:
+    RANGER_ACT_TQ_CONV_SLIP: 0
+  response: 7E805621E140000
+- expected_values:
+    RANGER_ACT_TQ_CONV_SLIP: -16.75
+  response: 7E805621E14FFBD
+- expected_values:
+    RANGER_ACT_TQ_CONV_SLIP: -3.25
+  response: 7E805621E14FFF3
