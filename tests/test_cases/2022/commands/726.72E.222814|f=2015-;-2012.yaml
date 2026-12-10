@@ -1,8 +1,8 @@
 command_id: 726.72E.222814|f=2015-;-2012
 test_cases:
 - expected_values:
-    RANGER_TP_FR: 27.6
-  response: '72E056228140228'
+    RANGER_TP_FR: 27.35
+  response: '72E056228140223'
 - expected_values:
     RANGER_TP_FR: 38.3
   response: 72E0562281402FE

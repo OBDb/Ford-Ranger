@@ -1,0 +1,27 @@
+command_id: 7E0.7E8.22F46B
+test_cases:
+- expected_values:
+    RANGER_EGR_T_7E0_7E0: 1598.4
+  response: |-
+    7E8100862F46B400000
+    7E8210B000000000000
+- expected_values:
+    RANGER_EGR_T_7E0_7E0: 1598.4
+  response: |-
+    7E8100862F46B400000
+    7E8210C000000000000
+- expected_values:
+    RANGER_EGR_T_7E0_7E0: 1598.4
+  response: |-
+    7E8100862F46B400000
+    7E8210E000000000000
+- expected_values:
+    RANGER_EGR_T_7E0_7E0: 1598.4
+  response: |-
+    7E8100862F46B400000
+    7E8210F000000000000
+- expected_values:
+    RANGER_EGR_T_7E0_7E0: 1598.4
+  response: |-
+    7E8100862F46B400000
+    7E82113000000000000

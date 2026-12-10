@@ -1,0 +1,23 @@
+command_id: 7E0.7E8.2203E3
+test_cases:
+- expected_values:
+    RANGER_PF_DIFF_P_FEEDBACK_V: 1.50458
+  response: 7E8056203E30604
+- expected_values:
+    RANGER_PF_DIFF_P_FEEDBACK_V: 1.50946
+  response: 7E8056203E30609
+- expected_values:
+    RANGER_PF_DIFF_P_FEEDBACK_V: 1.51435
+  response: 7E8056203E3060E
+- expected_values:
+    RANGER_PF_DIFF_P_FEEDBACK_V: 1.51924
+  response: 7E8056203E30613
+- expected_values:
+    RANGER_PF_DIFF_P_FEEDBACK_V: 1.53878
+  response: 7E8056203E30627
+- expected_values:
+    RANGER_PF_DIFF_P_FEEDBACK_V: 1.54854
+  response: 7E8056203E30631
+- expected_values:
+    RANGER_PF_DIFF_P_FEEDBACK_V: 1.57297
+  response: 7E8056203E3064A
