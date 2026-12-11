@@ -15,5 +15,5 @@ test_cases:
     RANGER_CMD_GEN_V: 12.99202
   response: 7E80562030467FF
 - expected_values:
-    RANGER_CMD_GEN_V: 15.19095
-  response: '7E8056203047999'
+    RANGER_CMD_GEN_V: 15.11629
+  response: '7E8056203047900'

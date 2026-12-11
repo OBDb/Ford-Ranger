@@ -9,5 +9,5 @@ test_cases:
     72E0462402A89
     72E0462402A89
 - expected_values:
-    RANGER_12V_V: 14.9
-  response: 72E0462402AB2
+    RANGER_12V_V: 14.95
+  response: 72E0462402AB3
