@@ -13,6 +13,9 @@ test_cases:
     RANGER_PF_DIFF_P_FEEDBACK_V: 1.51924
   response: 7E8056203E30613
 - expected_values:
+    RANGER_PF_DIFF_P_FEEDBACK_V: 1.53389
+  response: 7E8056203E30622
+- expected_values:
     RANGER_PF_DIFF_P_FEEDBACK_V: 1.53878
   response: 7E8056203E30627
 - expected_values:
