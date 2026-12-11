@@ -4,6 +4,9 @@ test_cases:
     RANGER_BAT_QUIESCENT: 22
   response: 72E0562402507FC
 - expected_values:
+    RANGER_BAT_QUIESCENT: 23
+  response: 72E0562402507FE
+- expected_values:
     RANGER_BAT_QUIESCENT: 24
   response: '72E056240250800'
 - expected_values:

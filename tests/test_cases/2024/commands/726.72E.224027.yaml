@@ -10,8 +10,8 @@ test_cases:
     > 7E0.7E8.015E
     7E804415E0000
 - expected_values:
-    RANGER_12V_AGE: 16176
-  response: 72E0562402702A2
+    RANGER_12V_AGE: 16392
+  response: 72E0562402702AB
 - expected_values:
     RANGER_12V_AGE: 21264
   response: '72E056240270376'
