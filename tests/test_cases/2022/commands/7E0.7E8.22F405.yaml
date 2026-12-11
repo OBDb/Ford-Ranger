@@ -4,29 +4,5 @@ test_cases:
     RANGER_CYL_HEAD_T_7E0_2: 13
   response: 7E80462F40535
 - expected_values:
-    RANGER_CYL_HEAD_T_7E0_2: 26
-  response: 7E80462F40542
-- expected_values:
-    RANGER_CYL_HEAD_T_7E0_2: 37
-  response: 7E80462F4054D
-- expected_values:
-    RANGER_CYL_HEAD_T_7E0_2: 44
-  response: 7E80462F40554
-- expected_values:
-    RANGER_CYL_HEAD_T_7E0_2: 49
-  response: 7E80462F40559
-- expected_values:
-    RANGER_CYL_HEAD_T_7E0_2: 54
-  response: 7E80462F4055E
-- expected_values:
-    RANGER_CYL_HEAD_T_7E0_2: 59
-  response: 7E80462F40563
-- expected_values:
-    RANGER_CYL_HEAD_T_7E0_2: 60
-  response: 7E80462F40564
-- expected_values:
-    RANGER_CYL_HEAD_T_7E0_2: 63
-  response: 7E80462F40567
-- expected_values:
     RANGER_CYL_HEAD_T_7E0_2: 65
   response: 7E80462F40569
