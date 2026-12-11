@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     RANGER_VEH_BAT_B_V: 13.8
   response: 72E046241E89C
+- expected_values:
+    RANGER_VEH_BAT_B_V: 13.9
+  response: 72E046241E89E
