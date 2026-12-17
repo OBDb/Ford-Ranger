@@ -1,8 +1,8 @@
 command_id: 7E0.7E8.22F442
 test_cases:
 - expected_values:
-    RANGER_BAT_V_7E0: 12.447
-  response: 7E80562F442309F
+    RANGER_BAT_V_7E0: 12.42
+  response: 7E80562F4423084
 - expected_values:
     RANGER_BAT_V_7E0: 14.595
   response: 7E80562F4423903

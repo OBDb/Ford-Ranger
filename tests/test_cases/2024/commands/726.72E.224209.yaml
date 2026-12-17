@@ -7,5 +7,5 @@ test_cases:
     RANGER_BAT_CURRENT: 14.25
   response: '72E0762420900003900'
 - expected_values:
-    RANGER_BAT_CURRENT: 50.5
-  response: 72E076242090000CA40
+    RANGER_BAT_CURRENT: 52.25
+  response: 72E076242090000D120
