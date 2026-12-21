@@ -1,0 +1,29 @@
+command_id: 7E0.7E8.220429
+test_cases:
+- expected_values:
+    RANGER_FUEL_T_7E0: 28.96875
+  response: 7E805620429073E
+- expected_values:
+    RANGER_FUEL_T_7E0: 29.96875
+  response: 7E805620429077E
+- expected_values:
+    RANGER_FUEL_T_7E0: 30.96875
+  response: 7E80562042907BE
+- expected_values:
+    RANGER_FUEL_T_7E0: 31.96875
+  response: 7E80562042907FE
+- expected_values:
+    RANGER_FUEL_T_7E0: 32.96875
+  response: 7E805620429083E
+- expected_values:
+    RANGER_FUEL_T_7E0: 33.96875
+  response: 7E805620429087E
+- expected_values:
+    RANGER_FUEL_T_7E0: 34.96875
+  response: 7E80562042908BE
+- expected_values:
+    RANGER_FUEL_T_7E0: 35.96875
+  response: 7E80562042908FE
+- expected_values:
+    RANGER_FUEL_T_7E0: 37.96875
+  response: 7E805620429097E
