@@ -1,0 +1,14 @@
+command_id: 730.738.22DD01
+test_cases:
+- expected_values:
+    RANGER_ODO_PSCM: 23410
+  response: 7380662DD01005B72
+- expected_values:
+    RANGER_ODO_PSCM: 23411
+  response: 7380662DD01005B73
+- expected_values:
+    RANGER_ODO_PSCM: 23412
+  response: 7380662DD01005B74
+- expected_values:
+    RANGER_ODO_PSCM: 23413
+  response: 7380662DD01005B75
