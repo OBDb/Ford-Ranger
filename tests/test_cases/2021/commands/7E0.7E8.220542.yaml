@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     RANGER_DIST_SINCE_OIL: 9310
   response: 7E805620542245E
+- expected_values:
+    RANGER_DIST_SINCE_OIL: 10181
+  response: 7E80562054227C5
