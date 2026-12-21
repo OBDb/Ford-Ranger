@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.2203F4
+test_cases:
+- expected_values:
+    RANGER_EXH_GAS_T_1: 85
+  response: 7E8046203F411
+- expected_values:
+    RANGER_EXH_GAS_T_1: 270
+  response: 7E8046203F436
