@@ -4,5 +4,8 @@ test_cases:
     RANGER_ODO_7E0: 71695
   response: 7E80662DD0101180F
 - expected_values:
-    RANGER_ODO_7E0: 71755
-  response: 7E80662DD0101184B
+    RANGER_ODO_7E0: 90033
+  response: 7E80662DD01015FB1
+- expected_values:
+    RANGER_ODO_7E0: 90068
+  response: 7E80662DD01015FD4
