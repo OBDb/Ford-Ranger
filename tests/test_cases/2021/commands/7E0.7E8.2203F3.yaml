@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.2203F3
+test_cases:
+- expected_values:
+    RANGER_SUMP_OIL_T_MEAS: 40
+  response: 7E8046203F350
+- expected_values:
+    RANGER_SUMP_OIL_T_MEAS: 90
+  response: 7E8046203F382
