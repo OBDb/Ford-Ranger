@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.22053F
+test_cases:
+- expected_values:
+    RANGER_TIME_SINCE_OIL: 150.98802
+  response: 7E80562053F26A7
+- expected_values:
+    RANGER_TIME_SINCE_OIL: 151.99512
+  response: 7E80562053F26E9
