@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.22DD05
+test_cases:
+- expected_values:
+    RANGER_EXT_TEMP: 22
+  response: 7E80462DD053E
+- expected_values:
+    RANGER_EXT_TEMP: 39
+  response: 7E80462DD054F
