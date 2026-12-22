@@ -21,3 +21,9 @@ test_cases:
 - expected_values:
     RANGER_WARMUP_CLR: 104
   response: 7E80462F43068
+- expected_values:
+    RANGER_WARMUP_CLR: 187
+  response: 7E80462F430BB
+- expected_values:
+    RANGER_WARMUP_CLR: 188
+  response: 7E80462F430BC
