@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.220569
+test_cases:
+- expected_values:
+    RANGER_EGR_COOLER_INLET_T: 93.1944
+  response: 7E8056205690BAB
+- expected_values:
+    RANGER_EGR_COOLER_INLET_T: 127.8576
+  response: '7E8056205691002'
+- expected_values:
+    RANGER_EGR_COOLER_INLET_T: 199.524
+  response: 7E80562056918FB
+- expected_values:
+    RANGER_EGR_COOLER_INLET_T: 426.5664
+  response: '7E8056205693568'
