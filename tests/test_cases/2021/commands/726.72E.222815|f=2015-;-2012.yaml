@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     RANGER_TP_RR: 36.45
   response: 72E0562281502D9
+- expected_values:
+    RANGER_TP_RR: 40.7
+  response: 72E05622815032E
