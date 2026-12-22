@@ -1,0 +1,8 @@
+command_id: 7E0.017D
+test_cases:
+- expected_values:
+    NOX_NTE_CARVE: 0
+    NOX_NTE_DEF: 0
+    NOX_NTE_IN: 0
+    NOX_NTE_OUT: 1
+  response: 7E803417D02
