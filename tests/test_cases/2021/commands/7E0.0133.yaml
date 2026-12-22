@@ -1,0 +1,8 @@
+command_id: 7E0.0133
+test_cases:
+- expected_values:
+    BARO: 87
+  response: '7E803413357'
+- expected_values:
+    BARO: 88
+  response: '7E803413358'
