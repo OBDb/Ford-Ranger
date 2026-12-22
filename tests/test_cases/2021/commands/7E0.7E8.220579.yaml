@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.220579
+test_cases:
+- expected_values:
+    RANGER_DPF_SOOT_LOAD: 11
+  response: 7E805620579000B
+- expected_values:
+    RANGER_DPF_SOOT_LOAD: 12
+  response: 7E805620579000C
+- expected_values:
+    RANGER_DPF_SOOT_LOAD: 13
+  response: 7E805620579000D
+- expected_values:
+    RANGER_DPF_SOOT_LOAD: 14
+  response: 7E805620579000E

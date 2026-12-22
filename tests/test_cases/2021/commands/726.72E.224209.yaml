@@ -6,3 +6,6 @@ test_cases:
 - expected_values:
     RANGER_BAT_CURRENT: 16.25
   response: 72E07624209000041E0
+- expected_values:
+    RANGER_BAT_CURRENT: -3.25
+  response: 72E07624209FFFFF3A0
