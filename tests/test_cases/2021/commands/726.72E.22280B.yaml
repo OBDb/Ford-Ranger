@@ -10,3 +10,8 @@ test_cases:
   response: |-
     72E100C62280B672DF7
     72E210902583F066100
+- expected_values:
+    RANGER_TYRE_T: 27
+  response: |-
+    72E100C62280B672E1D
+    72E212C030C43461300
