@@ -1,0 +1,52 @@
+command_id: 7E0.7E8.22F478
+test_cases:
+- expected_values:
+    RANGER_EGT_B1: 139.6
+  response: |-
+    7E8100C62F478070408
+    7E82104E60361000000
+- expected_values:
+    RANGER_EGT_B1: 139.7
+  response: |-
+    7E8100C62F47807058C
+    7E821063F04A6000000
+- expected_values:
+    RANGER_EGT_B1: 139.8
+  response: |-
+    7E8100C62F478070603
+    7E821060305CB000000
+- expected_values:
+    RANGER_EGT_B1: 139.8
+  response: |-
+    7E8100C62F478070603
+    7E821063F064F000000
+- expected_values:
+    RANGER_EGT_B1: 139.9
+  response: |-
+    7E8100C62F4780707F5
+    7E82107C60900000000
+- expected_values:
+    RANGER_EGT_B1: 140
+  response: |-
+    7E8100C62F478070839
+    7E821092008E8000000
+- expected_values:
+    RANGER_EGT_B1: 140.2
+  response: |-
+    7E8100C62F478070A81
+    7E82109F80CBD000000
+- expected_values:
+    RANGER_EGT_B1: 140.2
+  response: |-
+    7E8100C62F478070AFF
+    7E8210A310889000000
+- expected_values:
+    RANGER_EGT_B1: 140.5
+  response: |-
+    7E8100C62F478070D88
+    7E8210AFF0C6B000000
+- expected_values:
+    RANGER_EGT_B1: 140.5
+  response: |-
+    7E8100C62F478070DA2
+    7E8210E140B5D000000

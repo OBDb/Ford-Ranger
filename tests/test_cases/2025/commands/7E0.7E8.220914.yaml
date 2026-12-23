@@ -1,0 +1,29 @@
+command_id: 7E0.7E8.220914
+test_cases:
+- expected_values:
+    RANGER_APP1_V: 0.75195
+  response: '7E8056209140302'
+- expected_values:
+    RANGER_APP1_V: 0.75684
+  response: '7E8056209140307'
+- expected_values:
+    RANGER_APP1_V: 0.99121
+  response: 7E80562091403F7
+- expected_values:
+    RANGER_APP1_V: 1.05469
+  response: '7E8056209140438'
+- expected_values:
+    RANGER_APP1_V: 1.16699
+  response: 7E80562091404AB
+- expected_values:
+    RANGER_APP1_V: 1.19141
+  response: 7E80562091404C4
+- expected_values:
+    RANGER_APP1_V: 1.24023
+  response: 7E80562091404F6
+- expected_values:
+    RANGER_APP1_V: 1.26465
+  response: 7E805620914050F
+- expected_values:
+    RANGER_APP1_V: 1.33301
+  response: '7E8056209140555'
