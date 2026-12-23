@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.22070D
+test_cases:
+- expected_values:
+    RANGER_TRANSFER_CASE_FLUID_T: -238.1875
+  response: 7E80562070DF11D
+- expected_values:
+    RANGER_TRANSFER_CASE_FLUID_T: -224.1875
+  response: 7E80562070DF1FD
+- expected_values:
+    RANGER_TRANSFER_CASE_FLUID_T: -223.1875
+  response: 7E80562070DF20D
+- expected_values:
+    RANGER_TRANSFER_CASE_FLUID_T: -175.1875
+  response: 7E80562070DF50D
