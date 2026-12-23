@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.22051C
+test_cases:
+- expected_values:
+    RANGER_CHG_AIR_T: 27
+  response: 7E80462051C43
+- expected_values:
+    RANGER_CHG_AIR_T: 68
+  response: 7E80462051C6C
