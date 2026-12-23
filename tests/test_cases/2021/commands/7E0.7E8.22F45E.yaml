@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.22F45E
+test_cases:
+- expected_values:
+    RANGER_ENG_FUEL_RATE: 0
+  response: 7E80562F45E0000
+- expected_values:
+    RANGER_ENG_FUEL_RATE: 12.55
+  response: 7E80562F45E00FB
+- expected_values:
+    RANGER_ENG_FUEL_RATE: 13.3
+  response: 7E80562F45E010A

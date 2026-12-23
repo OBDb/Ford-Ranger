@@ -1,0 +1,13 @@
+command_id: 7E0.017F
+test_cases:
+- expected_values:
+    IDLE_TIME: 4674043
+    IDLE_TIME_SUP: 1
+    PTO_TIME: 0
+    PTO_TIME_SUP: 0
+    RUN_TIME: 13472604
+    RUN_TIME_SUP: 1
+  response: |-
+    7E8100F417F0300CD93
+    7E8215C004751FB0000
+    7E82200000000000000

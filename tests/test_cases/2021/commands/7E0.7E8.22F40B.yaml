@@ -1,8 +1,8 @@
 command_id: 7E0.7E8.22F40B
 test_cases:
 - expected_values:
-    RANGER_MAP: 8.12218
-  response: 7E80462F40B38
+    RANGER_MAP: 6.81683
+  response: 7E80462F40B2F
 - expected_values:
-    RANGER_MAP: 25.96197
-  response: 7E80462F40BB3
+    RANGER_MAP: 31.18337
+  response: 7E80462F40BD7
