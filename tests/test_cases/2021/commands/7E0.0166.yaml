@@ -1,0 +1,32 @@
+command_id: 7E0.0166
+test_cases:
+- expected_values:
+    MAFA: 15.78125
+    MAFA_SUP: 1
+    MAFB: 0
+    MAFB_SUP: 0
+  response: 7E80741660101F90000
+- expected_values:
+    MAFA: 15.96875
+    MAFA_SUP: 1
+    MAFB: 0
+    MAFB_SUP: 0
+  response: 7E80741660101FF0000
+- expected_values:
+    MAFA: 16.0625
+    MAFA_SUP: 1
+    MAFB: 0
+    MAFB_SUP: 0
+  response: '7E80741660102020000'
+- expected_values:
+    MAFA: 16.15625
+    MAFA_SUP: 1
+    MAFB: 0
+    MAFB_SUP: 0
+  response: '7E80741660102050000'
+- expected_values:
+    MAFA: 16.75
+    MAFA_SUP: 1
+    MAFB: 0
+    MAFB_SUP: 0
+  response: '7E80741660102180000'
