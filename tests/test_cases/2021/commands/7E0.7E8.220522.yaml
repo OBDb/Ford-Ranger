@@ -1,0 +1,8 @@
+command_id: 7E0.7E8.220522
+test_cases:
+- expected_values:
+    RANGER_FUEL_T: 28
+  response: '7E80462052244'
+- expected_values:
+    RANGER_FUEL_T: 58
+  response: '7E80462052262'
