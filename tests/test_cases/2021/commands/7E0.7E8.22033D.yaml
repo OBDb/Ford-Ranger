@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.22033D
+test_cases:
+- expected_values:
+    RANGER_MASS_AIRFLOW_SENS: 744
+  response: 7E80562033D0BA0
+- expected_values:
+    RANGER_MASS_AIRFLOW_SENS: 767.25
+  response: 7E80562033D0BFD
+- expected_values:
+    RANGER_MASS_AIRFLOW_SENS: 3584
+  response: 7E80562033D3800
+- expected_values:
+    RANGER_MASS_AIRFLOW_SENS: 7299.25
+  response: 7E80562033D720D
