@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.220370
+test_cases:
+- expected_values:
+    RANGER_MAP_HIRES: 87
+  response: 7E805620370015C
+- expected_values:
+    RANGER_MAP_HIRES: 127.75
+  response: 7E80562037001FF
+- expected_values:
+    RANGER_MAP_HIRES: 128.75
+  response: '7E8056203700203'
+- expected_values:
+    RANGER_MAP_HIRES: 197
+  response: '7E8056203700314'
