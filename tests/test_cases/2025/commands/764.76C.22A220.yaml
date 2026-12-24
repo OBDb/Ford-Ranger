@@ -1,5 +1,11 @@
 command_id: 764.76C.22A220
 test_cases:
 - expected_values:
+    RANGER_FSM_AUTOMATIC: 0.4
+  response: 76C0562A2200004
+- expected_values:
+    RANGER_FSM_AUTOMATIC: 0.5
+  response: 76C0562A2200005
+- expected_values:
     RANGER_FSM_AUTOMATIC: 0.6
   response: 76C0562A2200006

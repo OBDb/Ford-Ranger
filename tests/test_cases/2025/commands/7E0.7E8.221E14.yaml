@@ -4,8 +4,8 @@ test_cases:
     RANGER_ACT_TQ_CONV_SLIP: 0
   response: 7E805621E140000
 - expected_values:
-    RANGER_ACT_TQ_CONV_SLIP: 63.25
-  response: 7E805621E1400FD
+    RANGER_ACT_TQ_CONV_SLIP: -21
+  response: 7E805621E14FFAC
 - expected_values:
-    RANGER_ACT_TQ_CONV_SLIP: -4
-  response: 7E805621E14FFF0
+    RANGER_ACT_TQ_CONV_SLIP: -0.25
+  response: 7E805621E14FFFF

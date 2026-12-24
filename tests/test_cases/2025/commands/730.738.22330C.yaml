@@ -1,17 +1,8 @@
 command_id: 730.738.22330C
 test_cases:
 - expected_values:
-    RANGER_STEER_SHFT_TQ: -1.2
-  response: 7380462330C73
-- expected_values:
-    RANGER_STEER_SHFT_TQ: 0.3
-  response: 7380462330C82
-- expected_values:
-    RANGER_STEER_SHFT_TQ: 0.8
-  response: 7380462330C87
-- expected_values:
-    RANGER_STEER_SHFT_TQ: 1.5
-  response: 7380462330C8E
+    RANGER_STEER_SHFT_TQ: -2.5
+  response: 7380462330C66
 - expected_values:
     RANGER_STEER_SHFT_TQ: 2
   response: 7380462330C93

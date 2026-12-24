@@ -1,8 +1,23 @@
 command_id: 760.768.222B0B
 test_cases:
 - expected_values:
+    RANGER_YAW_RATE_SIG: 0
+  response: 76805622B0B0000
+- expected_values:
+    RANGER_YAW_RATE_SIG: 4
+  response: 76805622B0B0014
+- expected_values:
+    RANGER_YAW_RATE_SIG: 9.8
+  response: 76805622B0B0031
+- expected_values:
+    RANGER_YAW_RATE_SIG: -13.6
+  response: 76805622B0BFFBC
+- expected_values:
     RANGER_YAW_RATE_SIG: -0.8
   response: 76805622B0BFFFC
+- expected_values:
+    RANGER_YAW_RATE_SIG: -0.6
+  response: 76805622B0BFFFD
 - expected_values:
     RANGER_YAW_RATE_SIG: -0.4
   response: 76805622B0BFFFE
