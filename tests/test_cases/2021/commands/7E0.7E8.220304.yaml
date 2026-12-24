@@ -7,8 +7,8 @@ test_cases:
     RANGER_CMD_GEN_V: 12.87246
   response: 7E805620304670A
 - expected_values:
-    RANGER_CMD_GEN_V: 14.1115
-  response: 7E80562030470F5
+    RANGER_CMD_GEN_V: 14.49116
+  response: 7E80562030473FF
 - expected_values:
-    RANGER_CMD_GEN_V: 14.3716
-  response: 7E805620304730A
+    RANGER_CMD_GEN_V: 14.51117
+  response: '7E8056203047428'
