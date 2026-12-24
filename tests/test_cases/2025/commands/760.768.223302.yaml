@@ -4,11 +4,11 @@ test_cases:
     RANGER_BCM_STEER_ANG_ACT: -608
   response: 7680562330206B8
 - expected_values:
-    RANGER_BCM_STEER_ANG_ACT: -602
-  response: 7680562330206F4
+    RANGER_BCM_STEER_ANG_ACT: -141
+  response: 7680562330218F6
 - expected_values:
-    RANGER_BCM_STEER_ANG_ACT: -366
-  response: 76805623302102C
+    RANGER_BCM_STEER_ANG_ACT: -36
+  response: 768056233021D10
 - expected_values:
     RANGER_BCM_STEER_ANG_ACT: 561
   response: '768056233023462'
