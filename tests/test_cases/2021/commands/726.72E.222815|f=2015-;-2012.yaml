@@ -7,5 +7,5 @@ test_cases:
     RANGER_TP_RR: 38.2
   response: 72E0562281502FC
 - expected_values:
-    RANGER_TP_RR: 40.7
-  response: 72E05622815032E
+    RANGER_TP_RR: 38.45
+  response: '72E056228150301'

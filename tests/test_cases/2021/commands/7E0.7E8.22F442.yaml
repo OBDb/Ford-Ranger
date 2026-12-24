@@ -7,8 +7,8 @@ test_cases:
     RANGER_BAT_V_7E0: 12.8
   response: 7E80562F4423200
 - expected_values:
-    RANGER_BAT_V_7E0: 14.08
-  response: 7E80562F4423700
-- expected_values:
     RANGER_BAT_V_7E0: 14.32
   response: 7E80562F44237F0
+- expected_values:
+    RANGER_BAT_V_7E0: 14.34
+  response: 7E80562F4423804
