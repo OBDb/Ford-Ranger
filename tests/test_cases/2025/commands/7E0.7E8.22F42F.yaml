@@ -1,8 +1,8 @@
 command_id: 7E0.7E8.22F42F
 test_cases:
 - expected_values:
-    RANGER_FLI: 18.43137
-  response: 7E80462F42F2F
+    RANGER_FLI: 13.72549
+  response: 7E80462F42F23
 - expected_values:
     RANGER_FLI: 31.76471
   response: 7E80462F42F51
