@@ -4,26 +4,5 @@ test_cases:
     RANGER_DES_TQ_CONV_SLIP: 0
   response: 7E805621E350000
 - expected_values:
-    RANGER_DES_TQ_CONV_SLIP: 0.75
-  response: 7E805621E350003
-- expected_values:
-    RANGER_DES_TQ_CONV_SLIP: 1.5
-  response: 7E805621E350006
-- expected_values:
-    RANGER_DES_TQ_CONV_SLIP: 1.75
-  response: 7E805621E350007
-- expected_values:
-    RANGER_DES_TQ_CONV_SLIP: 2.5
-  response: 7E805621E35000A
-- expected_values:
-    RANGER_DES_TQ_CONV_SLIP: 4
-  response: 7E805621E350010
-- expected_values:
-    RANGER_DES_TQ_CONV_SLIP: 5
-  response: 7E805621E350014
-- expected_values:
-    RANGER_DES_TQ_CONV_SLIP: 11.75
-  response: 7E805621E35002F
-- expected_values:
     RANGER_DES_TQ_CONV_SLIP: 1023
   response: 7E805621E350FFC

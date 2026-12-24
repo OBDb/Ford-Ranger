@@ -6,3 +6,12 @@ test_cases:
 - expected_values:
     RANGER_OUTDOOR_T_BCM: 7
   response: 7680462DD052F
+- expected_values:
+    RANGER_OUTDOOR_T_BCM: 8
+  response: 7680462DD0530
+- expected_values:
+    RANGER_OUTDOOR_T_BCM: 9
+  response: 7680462DD0531
+- expected_values:
+    RANGER_OUTDOOR_T_BCM: 10
+  response: 7680462DD0532
