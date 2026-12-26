@@ -15,3 +15,6 @@ test_cases:
 - expected_values:
     RANGER_TIME_SINCE_OIL: 154.98589
   response: 7E80562053F27AD
+- expected_values:
+    RANGER_TIME_SINCE_OIL: 156.98482
+  response: 7E80562053F2830
