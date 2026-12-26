@@ -4,5 +4,5 @@ test_cases:
     RANGER_SUMP_OIL_T_MEAS: 36
   response: 7E8046203F34C
 - expected_values:
-    RANGER_SUMP_OIL_T_MEAS: 95
-  response: 7E8046203F387
+    RANGER_SUMP_OIL_T_MEAS: 96
+  response: 7E8046203F388
