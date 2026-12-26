@@ -4,5 +4,5 @@ test_cases:
     RANGER_DPF_SOOT_LOAD: 11
   response: 7E805620579000B
 - expected_values:
-    RANGER_DPF_SOOT_LOAD: 30
-  response: 7E805620579001E
+    RANGER_DPF_SOOT_LOAD: 37
+  response: '7E8056205790025'

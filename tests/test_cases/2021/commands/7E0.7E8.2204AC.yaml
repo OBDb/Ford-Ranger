@@ -7,5 +7,8 @@ test_cases:
     RANGER_CYL_3_FUEL_QTY: 4.9152
   response: 7E8076204AC00099999
 - expected_values:
+    RANGER_CYL_3_FUEL_QTY: 6.76863
+  response: 7E8076204AC000D3851
+- expected_values:
     RANGER_CYL_3_FUEL_QTY: 14.4384
   response: 7E8076204AC001C3333
