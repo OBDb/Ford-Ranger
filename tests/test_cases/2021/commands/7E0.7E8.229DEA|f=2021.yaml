@@ -1,0 +1,9 @@
+# Synthetic decoder examples for Ford-Ranger.
+command_id: 7E0.7E8.229DEA|f=2021
+test_cases:
+- expected_values:
+    RANGER_FLI_9DEA: 40
+  response: '7E804629DEA66'
+- expected_values:
+    RANGER_FLI_9DEA: 60
+  response: '7E804629DEA99'

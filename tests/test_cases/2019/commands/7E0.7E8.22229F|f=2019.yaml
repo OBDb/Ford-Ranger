@@ -1,0 +1,9 @@
+# Synthetic decoder examples for Ford-Ranger.
+command_id: 7E0.7E8.22229F|f=2019
+test_cases:
+- expected_values:
+    RANGER_EGT_B1S3: 200
+  response: '7E80462229F28'
+- expected_values:
+    RANGER_EGT_B1S3: 640
+  response: '7E80462229F80'
