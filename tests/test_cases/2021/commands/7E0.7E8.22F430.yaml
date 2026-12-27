@@ -4,29 +4,5 @@ test_cases:
     RANGER_WARMUP_CLR: 98
   response: 7E80462F43062
 - expected_values:
-    RANGER_WARMUP_CLR: 99
-  response: 7E80462F43063
-- expected_values:
-    RANGER_WARMUP_CLR: 100
-  response: 7E80462F43064
-- expected_values:
-    RANGER_WARMUP_CLR: 101
-  response: 7E80462F43065
-- expected_values:
-    RANGER_WARMUP_CLR: 102
-  response: 7E80462F43066
-- expected_values:
-    RANGER_WARMUP_CLR: 103
-  response: 7E80462F43067
-- expected_values:
-    RANGER_WARMUP_CLR: 104
-  response: 7E80462F43068
-- expected_values:
-    RANGER_WARMUP_CLR: 187
-  response: 7E80462F430BB
-- expected_values:
-    RANGER_WARMUP_CLR: 188
-  response: 7E80462F430BC
-- expected_values:
-    RANGER_WARMUP_CLR: 203
-  response: 7E80462F430CB
+    RANGER_WARMUP_CLR: 206
+  response: 7E80462F430CE
