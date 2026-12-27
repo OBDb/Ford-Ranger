@@ -960,7 +960,7 @@
   "signals": [
     {"id": "RANGER_AWD_CLU_CMD_CTRL_SIG", "path": "Transmission", "fmt": { "len": 8, "max": 100, "mul": 20, "div": 51, "unit": "percent" }, "name": "All-wheel drive clutch, commanded control signal"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "229F"}, "freq": 15, "filter": { "years": [2019] },
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "229F"}, "freq": 5, "filter": { "to": 2022 },
   "signals": [
     {"id": "RANGER_EGT_B1S3", "path": "Engine", "fmt": { "len": 8, "max": 1275, "mul": 5, "unit": "celsius" }, "name": "Exhaust gas temperature, bank 1 sensor 3"}
   ]},
@@ -976,9 +976,9 @@
   "signals": [
     {"id": "RANGER_DTE_DISP", "path": "Trips", "fmt": { "len": 16, "max": 6553.5, "div": 10, "unit": "kilometers" }, "name": "Distance to empty, displayed", "suggestedMetric": "fuelRange"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "5A7A"}, "freq": 15, "filter": { "years": [2021] },
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "5A7A"}, "freq": 0.25, "filter": { "to": 2022 },
   "signals": [
-    {"id": "RANGER_GEAR_CODE", "path": "Transmission", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Transmission gear code"}
+    {"id": "RANGER_GEAR_CODE", "path": "Transmission", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Transmission gear, raw code"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "cmd": {"22": "9800"}, "freq": 1, "dbgfilter": { "to": 2019, "from": 2026 },
   "signals": [
@@ -988,9 +988,9 @@
   "signals": [
     {"id": "RANGER_PTC_HTR_DUTY", "path": "Climate", "fmt": { "len": 8, "max": 100, "unit": "percent" }, "name": "Cabin PTC heater output control"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "9DEA"}, "freq": 15, "filter": { "years": [2021] },
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "9DEA"}, "freq": 1, "filter": { "to": 2022 },
   "signals": [
-    {"id": "RANGER_FLI_9DEA", "path": "Fuel", "fmt": { "len": 8, "max": 100, "mul": 100, "div": 255, "unit": "percent" }, "name": "Fuel level, controller estimate"}
+    {"id": "RANGER_FLI_9DEA", "path": "Fuel", "fmt": { "len": 8, "max": 100, "mul": 100, "div": 255, "unit": "percent" }, "name": "Fuel level", "suggestedMetric": "fuelTankLevel"}
   ]},
 { "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "C974"}, "freq": 1,
   "signals": [

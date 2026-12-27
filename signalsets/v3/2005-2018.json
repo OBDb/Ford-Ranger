@@ -52,17 +52,17 @@
   "signals": [
     {"id": "RANGER_EOP", "path": "Engine", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Engine oil pressure"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "229F"}, "freq": 15, "filter": { "years": [2017] },
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "229F"}, "freq": 5, "filter": { "from": 2011 },
   "signals": [
     {"id": "RANGER_EGT_B1S3", "path": "Engine", "fmt": { "len": 8, "max": 1275, "mul": 5, "unit": "celsius" }, "name": "Exhaust gas temperature, bank 1 sensor 3"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "5A7A"}, "freq": 15, "filter": { "years": [2017] },
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "5A7A"}, "freq": 0.25, "filter": { "from": 2011 },
   "signals": [
-    {"id": "RANGER_GEAR_CODE", "path": "Transmission", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Transmission gear code"}
+    {"id": "RANGER_GEAR_CODE", "path": "Transmission", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Transmission gear, raw code"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "9DEA"}, "freq": 15, "filter": { "years": [2015] },
+{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "9DEA"}, "freq": 1, "filter": { "from": 2011 },
   "signals": [
-    {"id": "RANGER_FLI_9DEA", "path": "Fuel", "fmt": { "len": 8, "max": 100, "mul": 100, "div": 255, "unit": "percent" }, "name": "Fuel level, controller estimate"}
+    {"id": "RANGER_FLI_9DEA", "path": "Fuel", "fmt": { "len": 8, "max": 100, "mul": 100, "div": 255, "unit": "percent" }, "name": "Fuel level", "suggestedMetric": "fuelTankLevel"}
   ]}
 ]
 }

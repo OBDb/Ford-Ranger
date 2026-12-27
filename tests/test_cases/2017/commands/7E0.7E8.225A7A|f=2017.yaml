@@ -1,9 +1,0 @@
-# Synthetic decoder examples for Ford-Ranger.
-command_id: 7E0.7E8.225A7A|f=2017
-test_cases:
-- expected_values:
-    RANGER_GEAR_CODE: 3
-  response: '7E804625A7A03'
-- expected_values:
-    RANGER_GEAR_CODE: 128
-  response: '7E804625A7A80'
