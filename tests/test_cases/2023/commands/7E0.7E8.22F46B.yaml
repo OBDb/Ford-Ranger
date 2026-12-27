@@ -1,0 +1,17 @@
+command_id: 7E0.7E8.22F46B
+test_cases:
+- expected_values:
+    RANGER_EGR_T_7E0_7E0: 1195.2
+  response: |-
+    7E8100862F46B304011
+    7E8210000CCCCCCCCCC
+- expected_values:
+    RANGER_EGR_T_7E0_7E0: 1197.2
+  response: |-
+    7E8100862F46B305411
+    7E8210000CCCCCCCCCC
+- expected_values:
+    RANGER_EGR_T_7E0_7E0: 1197.9
+  response: |-
+    7E8100862F46B305B11
+    7E8210000CCCCCCCCCC

@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.220914
+test_cases:
+- expected_values:
+    RANGER_APP1_V: 0.74707
+  response: 7E80562091402FD
+- expected_values:
+    RANGER_APP1_V: 0.88867
+  response: 7E805620914038E
+- expected_values:
+    RANGER_APP1_V: 1.20117
+  response: 7E80562091404CE
+- expected_values:
+    RANGER_APP1_V: 1.25977
+  response: 7E805620914050A
