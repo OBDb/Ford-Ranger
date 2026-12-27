@@ -1,0 +1,17 @@
+command_id: 7E0.7E8.22098A
+test_cases:
+- expected_values:
+    RANGER_FUEL_CORR_CYL_1: 0
+  response: 7E80762098A00002147
+- expected_values:
+    RANGER_FUEL_CORR_CYL_1: 0
+  response: 7E80762098A000023D7
+- expected_values:
+    RANGER_FUEL_CORR_CYL_1: 0
+  response: 7E80762098A00002666
+- expected_values:
+    RANGER_FUEL_CORR_CYL_1: 0
+  response: 7E80762098A00003D70
+- expected_values:
+    RANGER_FUEL_CORR_CYL_1: 0
+  response: 7E80762098A0000428F

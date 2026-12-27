@@ -1,0 +1,5 @@
+command_id: 730.738.22DD01
+test_cases:
+- expected_values:
+    RANGER_ODO_PSCM: 103166
+  response: 7380662DD010192FE
