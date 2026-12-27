@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.22055D
+test_cases:
+- expected_values:
+    RANGER_EGR_COOLER_OUTLET_T: 28.4232
+  response: 7E80562055D038F
+- expected_values:
+    RANGER_EGR_COOLER_OUTLET_T: 29.9208
+  response: 7E80562055D03BF
+- expected_values:
+    RANGER_EGR_COOLER_OUTLET_T: 31.0128
+  response: 7E80562055D03E2
+- expected_values:
+    RANGER_EGR_COOLER_OUTLET_T: 51.6672
+  response: 7E80562055D0678

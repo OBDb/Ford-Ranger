@@ -1,0 +1,11 @@
+command_id: 760.768.22DD05
+test_cases:
+- expected_values:
+    RANGER_OUTDOOR_T_BCM: 26
+  response: 7680462DD0542
+- expected_values:
+    RANGER_OUTDOOR_T_BCM: 27
+  response: 7680462DD0543
+- expected_values:
+    RANGER_OUTDOOR_T_BCM: 29
+  response: 7680462DD0545

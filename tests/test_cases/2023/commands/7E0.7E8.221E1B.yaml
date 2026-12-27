@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.221E1B
+test_cases:
+- expected_values:
+    RANGER_ACT_OUTPUT_SHFT_SPD: 546
+  response: 7E805621E1B0888
+- expected_values:
+    RANGER_ACT_OUTPUT_SHFT_SPD: 984.5
+  response: 7E805621E1B0F62
+- expected_values:
+    RANGER_ACT_OUTPUT_SHFT_SPD: 1571
+  response: 7E805621E1B188C

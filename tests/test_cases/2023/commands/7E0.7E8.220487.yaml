@@ -1,0 +1,5 @@
+command_id: 7E0.7E8.220487
+test_cases:
+- expected_values:
+    RANGER_DEF_LEVEL: 63.75
+  response: 7E805620487FFFE

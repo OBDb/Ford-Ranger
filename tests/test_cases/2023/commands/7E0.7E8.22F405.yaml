@@ -1,0 +1,11 @@
+command_id: 7E0.7E8.22F405
+test_cases:
+- expected_values:
+    RANGER_CYL_HEAD_T_7E0_2: 48
+  response: 7E80462F40558
+- expected_values:
+    RANGER_CYL_HEAD_T_7E0_2: 50
+  response: 7E80462F4055A
+- expected_values:
+    RANGER_CYL_HEAD_T_7E0_2: 63
+  response: 7E80462F40567
