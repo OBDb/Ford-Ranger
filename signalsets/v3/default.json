@@ -159,27 +159,27 @@
   "signals": [
     {"id": "RANGER_CAR_T", "path": "Engine", "fmt": { "len": 8, "max": 31.875, "div": 8, "unit": "celsius" }, "name": "In car temperature"}
   ]},
-{ "hdr": "730", "rax": "738", "cmd": {"22": "330C"}, "freq": 0.25, "dbgfilter": { "to": 2023, "from": 2026 },
+{ "hdr": "730", "rax": "738", "cmd": {"22": "330C"}, "freq": 0.25, "dbgfilter": { "to": 2021, "years": [2023], "from": 2026 },
   "signals": [
     {"id": "RANGER_STEER_SHFT_TQ", "path": "Engine", "fmt": { "len": 8, "max": 12.8, "min": -12.7, "div": 10, "add": -12.7, "unit": "newtonMeters" }, "name": "Steering shaft torque"}
   ]},
-{ "hdr": "730", "rax": "738", "cmd": {"22": "DD01"}, "freq": 30, "dbgfilter": { "to": 2023, "from": 2026 },
+{ "hdr": "730", "rax": "738", "cmd": {"22": "DD01"}, "freq": 30, "dbgfilter": { "to": 2021, "years": [2023], "from": 2026 },
   "signals": [
     {"id": "RANGER_ODO_PSCM", "path": "Trips", "fmt": { "len": 24, "max": 16777215, "unit": "kilometers" }, "name": "Odometer, power steering module"}
   ]},
-{ "hdr": "760", "rax": "768", "cmd": {"22": "2B0B"}, "freq": 1, "dbgfilter": { "to": 2023, "from": 2026 },
+{ "hdr": "760", "rax": "768", "cmd": {"22": "2B0B"}, "freq": 1, "dbgfilter": { "to": 2021, "years": [2023], "from": 2026 },
   "signals": [
     {"id": "RANGER_YAW_RATE_SIG", "path": "Engine", "fmt": { "len": 16, "max": 6553, "min": -6553, "div": 5, "sign": true, "unit": "unknown" }, "name": "Yaw rate signal"}
   ]},
-{ "hdr": "760", "rax": "768", "cmd": {"22": "3302"}, "freq": 0.25, "dbgfilter": { "to": 2023, "from": 2026 },
+{ "hdr": "760", "rax": "768", "cmd": {"22": "3302"}, "freq": 0.25, "dbgfilter": { "to": 2021, "years": [2023], "from": 2026 },
   "signals": [
     {"id": "RANGER_BCM_STEER_ANG_ACT", "path": "Engine", "fmt": { "len": 16, "max": 5773, "min": -780, "div": 10, "add": -780, "unit": "degrees" }, "name": "Steering angle from the body module, actual value"}
   ]},
-{ "hdr": "760", "rax": "768", "cmd": {"22": "DD05"}, "freq": 5, "dbgfilter": { "to": 2023, "from": 2026 },
+{ "hdr": "760", "rax": "768", "cmd": {"22": "DD05"}, "freq": 5, "dbgfilter": { "to": 2021, "years": [2023], "from": 2026 },
   "signals": [
     {"id": "RANGER_OUTDOOR_T_BCM", "path": "Engine", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Outdoor temperature, BCM"}
   ]},
-{ "hdr": "764", "rax": "76C", "cmd": {"22": "A220"}, "freq": 1, "dbgfilter": { "to": 2023, "from": 2026 },
+{ "hdr": "764", "rax": "76C", "cmd": {"22": "A220"}, "freq": 1, "dbgfilter": { "to": 2021, "years": [2023], "from": 2026 },
   "signals": [
     {"id": "RANGER_FSM_AUTOMATIC", "path": "Engine", "fmt": { "len": 16, "max": 3276, "min": -3276, "div": 10, "sign": true, "unit": "degrees" }, "name": "Forward sensing module automatic alignment offset"}
   ]},
@@ -345,7 +345,7 @@
   "signals": [
     {"id": "RANGER_MIS_MON_STAT", "path": "Engine", "fmt": { "len": 1, "max": 1, "unit": "offon" }, "name": "Misfire monitor status"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "03C3"}, "freq": 1,
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "03C3"}, "freq": 1, "dbgfilter": { "to": 2021, "from": 2023 },
   "signals": [
     {"id": "RANGER_FUEL_RAIL_P_CTRL", "path": "Fuel", "fmt": { "len": 8, "max": 127, "div": 2, "unit": "percent" }, "name": "Fuel rail pressure control"}
   ]},
@@ -369,15 +369,15 @@
   "signals": [
     {"id": "RANGER_IGN_CORR_CYL1", "path": "Engine", "fmt": { "len": 16, "max": 63.9, "min": -64, "div": 512, "sign": true, "unit": "degrees" }, "name": "Ignition correction, cylinder 1"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "03F3"}, "freq": 5, "dbgfilter": { "to": 2020, "years": [2022], "from": 2024 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "03F3"}, "freq": 5, "dbgfilter": { "to": 2020, "from": 2024 },
   "signals": [
     {"id": "RANGER_SUMP_OIL_T_MEAS", "path": "Engine", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Sump oil temperature measured", "suggestedMetric": "engineOilTemperature"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "03F4"}, "freq": 5, "dbgfilter": { "to": 2020, "years": [2022], "from": 2024 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "03F4"}, "freq": 5, "dbgfilter": { "to": 2020, "from": 2024 },
   "signals": [
     {"id": "RANGER_EXH_GAS_T_1", "path": "Engine", "fmt": { "len": 8, "max": 1275, "mul": 5, "unit": "celsius" }, "name": "Exhaust gas temperature 1"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "03F5"}, "freq": 5, "dbgfilter": { "to": 2020, "years": [2022], "from": 2024 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "03F5"}, "freq": 5, "dbgfilter": { "to": 2020, "from": 2024 },
   "signals": [
     {"id": "RANGER_EXH_GAS_T_2", "path": "Engine", "fmt": { "len": 8, "max": 1275, "mul": 5, "unit": "celsius" }, "name": "Exhaust gas temperature 2"}
   ]},
@@ -434,11 +434,11 @@
   "signals": [
     {"id": "RANGER_INJ_MODE", "path": "Engine", "fmt": { "len": 8, "max": 7, "unit": "scalar" }, "name": "Injection mode"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "0487"}, "freq": 1,
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "0487"}, "freq": 1, "dbgfilter": { "to": 2021, "from": 2023 },
   "signals": [
     {"id": "RANGER_DEF_LEVEL", "path": "Engine", "fmt": { "len": 8, "max": 63.75, "div": 4, "unit": "liters" }, "name": "Diesel exhaust fluid level"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "048F"}, "freq": 1, "dbgfilter": { "to": 2022, "from": 2024 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "048F"}, "freq": 1, "dbgfilter": { "to": 2021, "from": 2024 },
   "signals": [
     {"id": "RANGER_FUEL_CORR_CYL_6", "path": "Fuel", "fmt": { "len": 16, "max": 16383, "min": -16384, "div": 2, "sign": true, "unit": "unknown" }, "name": "Fuel correction, cylinder 6"}
   ]},
@@ -450,27 +450,27 @@
   "signals": [
     {"id": "RANGER_CYL_7_FUEL_BALANCE", "path": "Fuel", "fmt": {"bix": 8, "len": 24, "max": 65.53, "min": -65.53, "div": 128000, "sign": true, "unit": "scalar" }, "name": "Cylinder 7 fuel balance correction"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "04AA"}, "freq": 1, "dbgfilter": { "to": 2020, "from": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "04AA"}, "freq": 1, "dbgfilter": { "to": 2020, "from": 2023 },
   "signals": [
     {"id": "RANGER_CYL_1_FUEL_QTY", "path": "Fuel", "fmt": {"bix": 8, "len": 24, "max": 65.53, "min": -65.53, "div": 128000, "sign": true, "unit": "scalar" }, "name": "Cylinder 1 fuel quantity"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "04AB"}, "freq": 1, "dbgfilter": { "to": 2020, "from": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "04AB"}, "freq": 1, "dbgfilter": { "to": 2020, "from": 2023 },
   "signals": [
     {"id": "RANGER_CYL_2_FUEL_QTY", "path": "Fuel", "fmt": {"bix": 8, "len": 24, "max": 65.53, "min": -65.53, "div": 128000, "sign": true, "unit": "scalar" }, "name": "Cylinder 2 fuel quantity"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "04AC"}, "freq": 1, "dbgfilter": { "to": 2020, "from": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "04AC"}, "freq": 1, "dbgfilter": { "to": 2020, "from": 2023 },
   "signals": [
     {"id": "RANGER_CYL_3_FUEL_QTY", "path": "Fuel", "fmt": {"bix": 8, "len": 24, "max": 65.53, "min": -65.53, "div": 128000, "sign": true, "unit": "scalar" }, "name": "Cylinder 3 fuel quantity"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "04AD"}, "freq": 1, "dbgfilter": { "to": 2020, "from": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "04AD"}, "freq": 1, "dbgfilter": { "to": 2020, "from": 2023 },
   "signals": [
     {"id": "RANGER_CYL_4_FUEL_QTY", "path": "Fuel", "fmt": {"bix": 8, "len": 24, "max": 65.53, "min": -65.53, "div": 128000, "sign": true, "unit": "scalar" }, "name": "Cylinder 4 fuel quantity"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "04AE"}, "freq": 1, "dbgfilter": { "to": 2020, "from": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "04AE"}, "freq": 1, "dbgfilter": { "to": 2020, "from": 2023 },
   "signals": [
     {"id": "RANGER_CYL_5_FUEL_QTY", "path": "Fuel", "fmt": {"bix": 8, "len": 24, "max": 65.53, "min": -65.53, "div": 128000, "sign": true, "unit": "scalar" }, "name": "Cylinder 5 fuel quantity"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dbg": true, "cmd": {"22": "04AF"}, "freq": 1,
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "04AF"}, "freq": 1, "dbgfilter": { "to": 2021, "from": 2023 },
   "signals": [
     {"id": "RANGER_CYL_6_FUEL_QTY", "path": "Fuel", "fmt": {"bix": 8, "len": 24, "max": 65.53, "min": -65.53, "div": 128000, "sign": true, "unit": "scalar" }, "name": "Cylinder 6 fuel quantity"}
   ]},
@@ -486,11 +486,11 @@
   "signals": [
     {"id": "RANGER_GEN_CURRENT", "path": "Engine", "fmt": { "len": 16, "max": 511.8205, "min": -511.8361, "mul": 781, "div": 50000, "sign": true, "unit": "amps" }, "name": "Generator current"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "0508"}, "freq": 5, "dbgfilter": { "to": 2020, "years": [2022], "from": 2024 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "0508"}, "freq": 5, "dbgfilter": { "to": 2020, "from": 2024 },
   "signals": [
     {"id": "RANGER_CHG_AIR_COOLER_T", "path": "Battery", "fmt": { "len": 16, "max": 524280, "mul": 8, "unit": "unknown" }, "name": "Charge air cooler temperature"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "051C"}, "freq": 5, "dbgfilter": { "to": 2020, "years": [2022], "from": 2024 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "051C"}, "freq": 5, "dbgfilter": { "to": 2020, "from": 2024 },
   "signals": [
     {"id": "RANGER_CHG_AIR_T", "path": "Battery", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Charge air temperature"}
   ]},
@@ -498,19 +498,19 @@
   "signals": [
     {"id": "RANGER_CYL_HEAD_T", "path": "Engine", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Cylinder head temperature"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "0522"}, "freq": 5, "dbgfilter": { "to": 2020, "years": [2022], "from": 2024 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "0522"}, "freq": 5, "dbgfilter": { "to": 2020, "from": 2024 },
   "signals": [
     {"id": "RANGER_FUEL_T", "path": "Fuel", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Fuel temperature"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "052E"}, "freq": 1, "dbgfilter": { "to": 2020, "years": [2022], "from": 2024 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "052E"}, "freq": 1, "dbgfilter": { "to": 2020, "from": 2024 },
   "signals": [
     {"id": "RANGER_EGR_OPEN", "path": "Engine", "fmt": { "len": 8, "max": 100, "mul": 20, "div": 51, "unit": "percent" }, "name": "Exhaust gas recirculation open"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "053F"}, "freq": 30, "dbgfilter": { "to": 2020, "years": [2022], "from": 2024 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "053F"}, "freq": 30, "dbgfilter": { "to": 2020, "from": 2024 },
   "signals": [
     {"id": "RANGER_TIME_SINCE_OIL", "path": "Engine", "fmt": { "len": 16, "max": 1000, "mul": 200, "div": 13107, "unit": "unknown" }, "name": "Time since last oil change"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "0542"}, "freq": 30, "dbgfilter": { "to": 2020, "years": [2022], "from": 2024 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "0542"}, "freq": 30, "dbgfilter": { "to": 2020, "from": 2024 },
   "signals": [
     {"id": "RANGER_DIST_SINCE_OIL", "path": "Trips", "fmt": { "len": 16, "max": 65535, "unit": "kilometers" }, "name": "Distance since last oil change"}
   ]},
@@ -526,7 +526,7 @@
   "signals": [
     {"id": "RANGER_PCM_ENG_OIL_LIFE_REM", "path": "Engine", "fmt": { "len": 8, "max": 100, "unit": "percent" }, "name": "Oil life remaining"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "054C"}, "freq": 1, "dbgfilter": { "to": 2020, "from": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "054C"}, "freq": 1, "dbgfilter": { "to": 2020, "from": 2023 },
   "signals": [
     {"id": "RANGER_DILUTION_OIL_FUEL", "path": "Fuel", "fmt": { "len": 8, "max": 255, "unit": "percent" }, "name": "Dilution of oil with fuel"}
   ]},
@@ -534,15 +534,15 @@
   "signals": [
     {"id": "RANGER_LPFP_SENS_V", "path": "Engine", "fmt": { "len": 16, "max": 5, "div": 1024, "sign": true, "unit": "volts" }, "name": "Fuel pressure sensor voltage, low"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "055D"}, "freq": 5, "dbgfilter": { "to": 2020, "from": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "055D"}, "freq": 5, "dbgfilter": { "to": 2020, "from": 2023 },
   "signals": [
     {"id": "RANGER_EGR_COOLER_OUTLET_T", "path": "Engine", "fmt": { "len": 16, "max": 1022, "min": -1022, "mul": 39, "div": 1250, "sign": true, "unit": "celsius" }, "name": "Exhaust gas recirculation cooler outlet temperature"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "0569"}, "freq": 5, "dbgfilter": { "to": 2020, "from": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "0569"}, "freq": 5, "dbgfilter": { "to": 2020, "from": 2023 },
   "signals": [
     {"id": "RANGER_EGR_COOLER_INLET_T", "path": "Engine", "fmt": { "len": 16, "max": 1022, "min": -1022, "mul": 39, "div": 1250, "sign": true, "unit": "celsius" }, "name": "Exhaust gas recirculation cooler inlet temperature"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "0579"}, "freq": 1, "dbgfilter": { "to": 2020, "from": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "0579"}, "freq": 1, "dbgfilter": { "to": 2020, "from": 2023 },
   "signals": [
     {"id": "RANGER_DPF_SOOT_LOAD", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "percent" }, "name": "Diesel particulate filter soot load, variant 2"}
   ]},
@@ -582,7 +582,7 @@
   "signals": [
     {"id": "RANGER_TURBO_INLET_P", "path": "Engine", "fmt": { "len": 16, "max": 4095.9375, "div": 16, "unit": "kilopascal" }, "name": "Turbo inlet pressure"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "05EF"}, "freq": 1, "dbgfilter": { "to": 2020, "years": [2022], "from": 2024 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "05EF"}, "freq": 1, "dbgfilter": { "to": 2020, "from": 2024 },
   "signals": [
     {"id": "RANGER_EOP_DES", "path": "Engine", "fmt": { "len": 16, "max": 65535, "unit": "kilopascal" }, "name": "Engine oil pressure - desired"}
   ]},
@@ -602,7 +602,7 @@
   "signals": [
     {"id": "RANGER_GRILL_SHUT_DC", "path": "Engine", "fmt": { "len": 8, "max": 100, "mul": 100, "div": 255, "unit": "percent" }, "name": "Grill shutter duty cycle"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "070D"}, "freq": 5, "dbgfilter": { "to": 2020, "years": [2022], "from": 2024 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "070D"}, "freq": 5, "dbgfilter": { "to": 2020, "from": 2024 },
   "signals": [
     {"id": "RANGER_TRANSFER_CASE_FLUID_T", "path": "Engine", "fmt": { "len": 16, "max": 2047.9375, "min": -2048, "div": 16, "sign": true, "unit": "celsius" }, "name": "Transfer case fluid temperature"}
   ]},
@@ -634,19 +634,19 @@
   "signals": [
     {"id": "RANGER_VGT_DUTY", "path": "Engine", "fmt": { "len": 16, "max": 200, "mul": 100, "div": 32767, "unit": "percent" }, "name": "Variable geometry turbo duty cycle"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "098A"}, "freq": 1, "dbgfilter": { "to": 2020, "years": [2022], "from": 2024 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "098A"}, "freq": 1, "dbgfilter": { "to": 2020, "from": 2024 },
   "signals": [
     {"id": "RANGER_FUEL_CORR_CYL_1", "path": "Fuel", "fmt": { "len": 16, "max": 16383, "min": -16384, "div": 2, "sign": true, "unit": "unknown" }, "name": "Fuel correction, cylinder 1"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "098B"}, "freq": 1, "dbgfilter": { "to": 2020, "years": [2022], "from": 2024 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "098B"}, "freq": 1, "dbgfilter": { "to": 2020, "from": 2024 },
   "signals": [
     {"id": "RANGER_FUEL_CORR_CYL_2", "path": "Fuel", "fmt": { "len": 16, "max": 16383, "min": -16384, "div": 2, "sign": true, "unit": "unknown" }, "name": "Fuel correction, cylinder 2"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "098C"}, "freq": 1, "dbgfilter": { "to": 2020, "years": [2022], "from": 2024 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "098C"}, "freq": 1, "dbgfilter": { "to": 2020, "from": 2024 },
   "signals": [
     {"id": "RANGER_FUEL_CORR_CYL_3", "path": "Fuel", "fmt": { "len": 16, "max": 16383, "min": -16384, "div": 2, "sign": true, "unit": "unknown" }, "name": "Fuel correction, cylinder 3"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "098D"}, "freq": 1, "dbgfilter": { "to": 2020, "years": [2022], "from": 2024 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "098D"}, "freq": 1, "dbgfilter": { "to": 2020, "from": 2024 },
   "signals": [
     {"id": "RANGER_FUEL_CORR_CYL_4", "path": "Fuel", "fmt": { "len": 16, "max": 16383, "min": -16384, "div": 2, "sign": true, "unit": "unknown" }, "name": "Fuel correction, cylinder 4"}
   ]},
@@ -754,7 +754,7 @@
   "signals": [
     {"id": "RANGER_TQ_CONV_LINE_P", "path": "Transmission", "fmt": { "len": 8, "max": 8790.819, "mul": 172369, "div": 5000, "unit": "kilopascal" }, "name": "Torque converter line pressure"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "11D3"}, "freq": 1, "dbgfilter": { "to": 2020, "years": [2022], "from": 2024 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "11D3"}, "freq": 1, "dbgfilter": { "to": 2020, "from": 2024 },
   "signals": [
     {"id": "RANGER_FUEL_CORR_CYL_5", "path": "Fuel", "fmt": { "len": 16, "max": 16383, "min": -16384, "div": 2, "sign": true, "unit": "unknown" }, "name": "Fuel correction, cylinder 5"}
   ]},
@@ -766,7 +766,7 @@
   "signals": [
     {"id": "RANGER_EOT", "path": "Engine", "fmt": { "len": 16, "max": 615, "min": -40, "div": 100, "add": -40, "unit": "celsius" }, "name": "Engine oil temperature", "suggestedMetric": "engineOilTemperature"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "dout": "00", "cmd": {"22": "1411"}, "freq": 1, "dbgfilter": { "to": 2020, "from": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "dout": "00", "cmd": {"22": "1411"}, "freq": 1, "dbgfilter": { "to": 2020, "from": 2023 },
   "signals": [
     {"id": "RANGER_VOLUME_FUEL_DES", "path": "Fuel", "fmt": { "len": 16, "max": 4095, "div": 16, "unit": "scalar" }, "name": "Volume fuel, desired"}
   ]},
@@ -906,7 +906,7 @@
   "signals": [
     {"id": "RANGER_PCM_CMD_TRANS_MAIN_LINE_P", "path": "Transmission", "fmt": { "len": 16, "max": 65534, "min": -65536, "mul": 2, "sign": true, "unit": "kilopascal" }, "name": "Transmission pressure, commanded"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1E1B"}, "freq": 0.25, "dbgfilter": { "to": 2020, "from": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1E1B"}, "freq": 0.25, "dbgfilter": { "to": 2020, "from": 2023 },
   "signals": [
     {"id": "RANGER_ACT_OUTPUT_SHFT_SPD", "path": "Movement", "fmt": { "len": 16, "max": 16383, "div": 4, "unit": "rpm" }, "name": "Actual output shaft speed"}
   ]},
@@ -952,11 +952,11 @@
   "signals": [
     {"id": "RANGER_DES_TQ_CONV_SLIP", "path": "Transmission", "fmt": { "len": 16, "max": 8191, "min": -8192, "div": 4, "sign": true, "unit": "rpm" }, "name": "Desired torque converter slip"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1E62"}, "freq": 1, "dbgfilter": { "to": 2020, "years": [2022], "from": 2024 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1E62"}, "freq": 1, "dbgfilter": { "to": 2020, "from": 2024 },
   "signals": [
     {"id": "RANGER_AWD_CLU_DIAGNOSTIC", "path": "Transmission", "fmt": { "len": 8, "max": 100, "mul": 20, "div": 51, "unit": "percent" }, "name": "All-wheel drive clutch diagnostic signal"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1E63"}, "freq": 1, "dbgfilter": { "to": 2020, "years": [2022], "from": 2024 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "1E63"}, "freq": 1, "dbgfilter": { "to": 2020, "from": 2024 },
   "signals": [
     {"id": "RANGER_AWD_CLU_CMD_CTRL_SIG", "path": "Transmission", "fmt": { "len": 8, "max": 100, "mul": 20, "div": 51, "unit": "percent" }, "name": "All-wheel drive clutch, commanded control signal"}
   ]},
@@ -996,7 +996,7 @@
   "signals": [
     {"id": "RANGER_DPF_SOOT_LEVEL_C974", "path": "Engine", "fmt": { "len": 16, "max": 73.72, "div": 1000, "add": 8.192, "unit": "scalar" }, "name": "Diesel particulate filter soot level"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "D113"}, "freq": 1, "dbgfilter": { "to": 2020, "years": [2022], "from": 2024 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "D113"}, "freq": 1, "dbgfilter": { "to": 2020, "from": 2024 },
   "signals": [
     {"id": "RANGER_ALTERNATOR_CURRENT", "path": "Engine", "fmt": { "len": 16, "max": 3276, "div": 20, "unit": "amps" }, "name": "Alternator current output"}
   ]},
@@ -1004,7 +1004,7 @@
   "signals": [
     {"id": "RANGER_ODO_7E0", "path": "Trips", "fmt": { "len": 24, "max": 16777215, "unit": "kilometers" }, "name": "Odometer", "suggestedMetric": "odometer"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "DD05"}, "freq": 10, "dbgfilter": { "to": 2020, "from": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "DD05"}, "freq": 10, "dbgfilter": { "to": 2020, "from": 2023 },
   "signals": [
     {"id": "RANGER_EXT_TEMP", "path": "Climate", "fmt": { "len": 8, "max": 215, "min": -40, "add": -40, "unit": "celsius" }, "name": "Exterior ambient temperature"}
   ]},
@@ -1096,7 +1096,7 @@
   "signals": [
     {"id": "RANGER_EGR_T_7E0_7E0", "path": "Engine", "fmt": { "len": 16, "max": 6513, "min": -40, "div": 10, "add": -40, "unit": "celsius" }, "name": "Exhaust gas recirculation temperature"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "F478"}, "freq": 5, "dbgfilter": { "to": 2020, "from": 2022 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "F478"}, "freq": 5, "dbgfilter": { "to": 2020, "from": 2023 },
   "signals": [
     {"id": "RANGER_EGT_B1", "path": "Engine", "fmt": { "len": 16, "max": 6513, "min": -40, "div": 10, "add": -40, "unit": "celsius" }, "name": "Exhaust gas temperature, bank 1"}
   ]},
@@ -1104,7 +1104,7 @@
   "signals": [
     {"id": "RANGER_PCM_VEH_ODO", "path": "Trips", "fmt": { "len": 32, "max": 429496729.5, "div": 10, "unit": "kilometers" }, "name": "Vehicle odometer", "suggestedMetric": "odometer"}
   ]},
-{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "F817"}, "freq": 30, "dbgfilter": { "to": 2022, "from": 2024 },
+{ "hdr": "7E0", "rax": "7E8", "cmd": {"22": "F817"}, "freq": 30, "dbgfilter": { "to": 2021, "from": 2024 },
   "signals": [
     {"id": "RANGER_TOT_DIST_LIFETIME", "path": "Trips", "fmt": {"bix": 32, "len": 32, "max": 429496729, "div": 10, "unit": "kilometers" }, "name": "Total distance, lifetime"}
   ]},
@@ -1112,7 +1112,7 @@
   "signals": [
     {"id": "RANGER_AC_P_7E0", "path": "Engine", "fmt": { "len": 8, "max": 3100, "mul": 12.156863, "unit": "kilopascal" }, "name": "Air conditioning pressure"}
   ]},
-{ "hdr": "7E1", "rax": "7E9", "dbg": true, "cmd": {"22": "180F"}, "freq": 1,
+{ "hdr": "7E1", "rax": "7E9", "cmd": {"22": "180F"}, "freq": 1, "dbgfilter": { "to": 2021, "from": 2023 },
   "signals": [
     {"id": "RANGER_TRANS_FLUID_FLUID", "path": "Transmission", "fmt": { "len": 8, "max": 255, "unit": "scalar" }, "name": "Transmission fluid fluid quality"}
   ]}

@@ -1,0 +1,17 @@
+command_id: 7E0.7E8.221411|dout=00
+test_cases:
+- expected_values:
+    RANGER_VOLUME_FUEL_DES: 5.625
+  response: 7E805621411005A
+- expected_values:
+    RANGER_VOLUME_FUEL_DES: 10.1875
+  response: 7E80562141100A3
+- expected_values:
+    RANGER_VOLUME_FUEL_DES: 10.4375
+  response: 7E80562141100A7
+- expected_values:
+    RANGER_VOLUME_FUEL_DES: 10.8125
+  response: 7E80562141100AD
+- expected_values:
+    RANGER_VOLUME_FUEL_DES: 11.25
+  response: 7E80562141100B4

@@ -9,3 +9,6 @@ test_cases:
 - expected_values:
     RANGER_AC_P_SENS_V: 1.28906
   response: '7E8056298000528'
+- expected_values:
+    RANGER_AC_P_SENS_V: 1.62207
+  response: 7E805629800067D

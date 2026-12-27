@@ -1,0 +1,20 @@
+command_id: 7E0.7E8.2203F3
+test_cases:
+- expected_values:
+    RANGER_SUMP_OIL_T_MEAS: 50
+  response: 7E8046203F35A
+- expected_values:
+    RANGER_SUMP_OIL_T_MEAS: 51
+  response: 7E8046203F35B
+- expected_values:
+    RANGER_SUMP_OIL_T_MEAS: 52
+  response: 7E8046203F35C
+- expected_values:
+    RANGER_SUMP_OIL_T_MEAS: 53
+  response: 7E8046203F35D
+- expected_values:
+    RANGER_SUMP_OIL_T_MEAS: 54
+  response: 7E8046203F35E
+- expected_values:
+    RANGER_SUMP_OIL_T_MEAS: 55
+  response: 7E8046203F35F

@@ -1,0 +1,14 @@
+command_id: 7E0.7E8.22052E
+test_cases:
+- expected_values:
+    RANGER_EGR_OPEN: 10.19608
+  response: 7E80462052E1A
+- expected_values:
+    RANGER_EGR_OPEN: 10.98039
+  response: 7E80462052E1C
+- expected_values:
+    RANGER_EGR_OPEN: 11.37255
+  response: 7E80462052E1D
+- expected_values:
+    RANGER_EGR_OPEN: 11.76471
+  response: 7E80462052E1E
