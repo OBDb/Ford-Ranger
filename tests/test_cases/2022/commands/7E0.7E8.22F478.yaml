@@ -1,0 +1,17 @@
+command_id: 7E0.7E8.22F478
+test_cases:
+- expected_values:
+    RANGER_EGT_B1: 37.4
+  response: |-
+    7E8100C62F47803060F
+    7E82105F276E476E4CC
+- expected_values:
+    RANGER_EGT_B1: 37.4
+  response: |-
+    7E8100C62F478030621
+    7E821060176E476E4CC
+- expected_values:
+    RANGER_EGT_B1: 37.4
+  response: |-
+    7E8100C62F478030621
+    7E821060F76E476E4CC
