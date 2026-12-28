@@ -7,5 +7,5 @@ test_cases:
     RANGER_12V_SOC: 56
   response: '72E0462402838'
 - expected_values:
-    RANGER_12V_SOC: 70
-  response: '72E0462402846'
+    RANGER_12V_SOC: 73
+  response: '72E0462402849'
