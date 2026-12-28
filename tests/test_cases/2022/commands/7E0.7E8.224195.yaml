@@ -4,8 +4,8 @@ test_cases:
     RANGER_DTE_DISP: 341.3
   response: 7E8056241950D55
 - expected_values:
-    RANGER_DTE_DISP: 355.2
-  response: 7E8056241950DE0
+    RANGER_DTE_DISP: 381.8
+  response: 7E8056241950EEA
 - expected_values:
     RANGER_DTE_DISP: 384.7
   response: 7E8056241950F07
