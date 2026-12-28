@@ -2,6 +2,38 @@ command_id: 7E0.0170
 test_cases:
 - expected_values:
     BP_A: BP_A_OL
+    BP_A_ACT: 105.375
+    BP_A_ACT_SUP: 1
+    BP_A_CMD: 101.78125
+    BP_A_CMD_SUP: 1
+    BP_A_SUP: 1
+    BP_B: BP_B_OL
+    BP_B_ACT: 0
+    BP_B_ACT_SUP: 0
+    BP_B_CMD: 0
+    BP_B_CMD_SUP: 0
+    BP_B_SUP: 0
+  response: |-
+    7E8100C4170070CB90D
+    7E8212C0000000005CC
+- expected_values:
+    BP_A: BP_A_OL
+    BP_A_ACT: 103.6875
+    BP_A_ACT_SUP: 1
+    BP_A_CMD: 102.09375
+    BP_A_CMD_SUP: 1
+    BP_A_SUP: 1
+    BP_B: BP_B_OL
+    BP_B_ACT: 0
+    BP_B_ACT_SUP: 0
+    BP_B_CMD: 0
+    BP_B_CMD_SUP: 0
+    BP_B_SUP: 0
+  response: |-
+    7E8100C4170070CC30C
+    7E821F60000000005CC
+- expected_values:
+    BP_A: BP_A_OL
     BP_A_ACT: 103.5
     BP_A_ACT_SUP: 1
     BP_A_CMD: 105.09375
@@ -16,3 +48,67 @@ test_cases:
   response: |-
     7E8100C4170070D230C
     7E821F00000000005CC
+- expected_values:
+    BP_A: BP_A_OL
+    BP_A_ACT: 104.59375
+    BP_A_ACT_SUP: 1
+    BP_A_CMD: 107.78125
+    BP_A_CMD_SUP: 1
+    BP_A_SUP: 1
+    BP_B: BP_B_OL
+    BP_B_ACT: 0
+    BP_B_ACT_SUP: 0
+    BP_B_CMD: 0
+    BP_B_CMD_SUP: 0
+    BP_B_SUP: 0
+  response: |-
+    7E8100C4170070D790D
+    7E821130000000005CC
+- expected_values:
+    BP_A: BP_A_CL
+    BP_A_ACT: 167.59375
+    BP_A_ACT_SUP: 1
+    BP_A_CMD: 160.28125
+    BP_A_CMD_SUP: 1
+    BP_A_SUP: 1
+    BP_B: BP_B_CL
+    BP_B_ACT: 0
+    BP_B_ACT_SUP: 0
+    BP_B_CMD: 0
+    BP_B_CMD_SUP: 0
+    BP_B_SUP: 0
+  response: |-
+    7E8100C417007140914
+    7E821F3000000000ACC
+- expected_values:
+    BP_A: BP_A_CL
+    BP_A_ACT: 162.375
+    BP_A_ACT_SUP: 1
+    BP_A_CMD: 167.5
+    BP_A_CMD_SUP: 1
+    BP_A_SUP: 1
+    BP_B: BP_B_CL
+    BP_B_ACT: 0
+    BP_B_ACT_SUP: 0
+    BP_B_CMD: 0
+    BP_B_CMD_SUP: 0
+    BP_B_SUP: 0
+  response: |-
+    7E8100C41700714F014
+    7E8214C000000000ACC
+- expected_values:
+    BP_A: BP_A_CL
+    BP_A_ACT: 236.78125
+    BP_A_ACT_SUP: 1
+    BP_A_CMD: 256.09375
+    BP_A_CMD_SUP: 1
+    BP_A_SUP: 1
+    BP_B: BP_B_CL
+    BP_B_ACT: 0
+    BP_B_ACT_SUP: 0
+    BP_B_CMD: 0
+    BP_B_CMD_SUP: 0
+    BP_B_SUP: 0
+  response: |-
+    7E8100C41700720031D
+    7E82199000000000ACC
