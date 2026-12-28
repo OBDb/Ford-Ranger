@@ -40,6 +40,7 @@ supported_commands_by_ecu:
   - 7DF.0110
   - 7DF.012F
   - 7DF.0133
+  - 7DF.0143
   - 7DF.0170
   - 7DF.01A6
   "7E0":
