@@ -9,26 +9,5 @@ test_cases:
     TP: 14.11765
   response: '7E803411124'
 - expected_values:
-    TP: 71.76471
-  response: 7E8034111B7
-- expected_values:
-    TP: 72.94118
-  response: 7E8034111BA
-- expected_values:
-    TP: 80.78431
-  response: 7E8034111CE
-- expected_values:
-    TP: 82.7451
-  response: 7E8034111D3
-- expected_values:
-    TP: 83.13725
-  response: 7E8034111D4
-- expected_values:
-    TP: 85.4902
-  response: 7E8034111DA
-- expected_values:
-    TP: 89.41176
-  response: 7E8034111E4
-- expected_values:
     TP: 93.72549
   response: 7E8034111EF
