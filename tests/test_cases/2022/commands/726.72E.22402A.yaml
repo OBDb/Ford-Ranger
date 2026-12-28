@@ -1,6 +1,9 @@
 command_id: 726.72E.22402A
 test_cases:
 - expected_values:
+    RANGER_12V_V: 14.35
+  response: '72E 04 62 40 2A A7 '
+- expected_values:
     RANGER_12V_V: 12
   response: 72E0462402A78
 - expected_values:
