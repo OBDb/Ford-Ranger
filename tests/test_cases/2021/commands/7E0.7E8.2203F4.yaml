@@ -4,5 +4,5 @@ test_cases:
     RANGER_EXH_GAS_T_1: 65
   response: 7E8046203F40D
 - expected_values:
-    RANGER_EXH_GAS_T_1: 585
-  response: 7E8046203F475
+    RANGER_EXH_GAS_T_1: 590
+  response: 7E8046203F476
