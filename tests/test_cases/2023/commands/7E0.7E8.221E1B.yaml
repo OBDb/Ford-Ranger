@@ -7,5 +7,14 @@ test_cases:
     RANGER_ACT_OUTPUT_SHFT_SPD: 984.5
   response: 7E805621E1B0F62
 - expected_values:
+    RANGER_ACT_OUTPUT_SHFT_SPD: 1059
+  response: 7E805621E1B108C
+- expected_values:
+    RANGER_ACT_OUTPUT_SHFT_SPD: 1412.5
+  response: 7E805621E1B1612
+- expected_values:
+    RANGER_ACT_OUTPUT_SHFT_SPD: 1456.5
+  response: 7E805621E1B16C2
+- expected_values:
     RANGER_ACT_OUTPUT_SHFT_SPD: 1571
   response: 7E805621E1B188C

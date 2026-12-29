@@ -7,5 +7,5 @@ test_cases:
     RANGER_RPM: 1470
   response: 7E80562F40C16F8
 - expected_values:
-    RANGER_RPM: 2244
-  response: 7E80562F40C2310
+    RANGER_RPM: 2944.5
+  response: 7E80562F40C2E02

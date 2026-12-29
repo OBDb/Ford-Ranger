@@ -15,3 +15,18 @@ test_cases:
   response: |-
     7E8100862F46B305B11
     7E8210000CCCCCCCCCC
+- expected_values:
+    RANGER_EGR_T_7E0_7E0: 1198
+  response: |-
+    7E8100862F46B305C17
+    7E8210000CCCCCCCCCC
+- expected_values:
+    RANGER_EGR_T_7E0_7E0: 1198.5
+  response: |-
+    7E8100862F46B306117
+    7E8210000CCCCCCCCCC
+- expected_values:
+    RANGER_EGR_T_7E0_7E0: 1198.6
+  response: |-
+    7E8100862F46B306217
+    7E8210000CCCCCCCCCC

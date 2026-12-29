@@ -9,3 +9,9 @@ test_cases:
 - expected_values:
     RANGER_ODO_PSCM: 103002
   response: 7380662DD0101925A
+- expected_values:
+    RANGER_ODO_PSCM: 103716
+  response: 7380662DD01019524
+- expected_values:
+    RANGER_ODO_PSCM: 103717
+  response: 7380662DD01019525

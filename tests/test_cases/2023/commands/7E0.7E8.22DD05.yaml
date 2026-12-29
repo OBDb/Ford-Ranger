@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     RANGER_EXT_TEMP: 26
   response: 7E80462DD0542
+- expected_values:
+    RANGER_EXT_TEMP: 34
+  response: 7E80462DD054A

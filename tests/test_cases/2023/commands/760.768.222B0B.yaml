@@ -7,6 +7,12 @@ test_cases:
     RANGER_YAW_RATE_SIG: -1.8
   response: 76805622B0BFFF7
 - expected_values:
+    RANGER_YAW_RATE_SIG: -1.2
+  response: 76805622B0BFFFA
+- expected_values:
+    RANGER_YAW_RATE_SIG: -1
+  response: 76805622B0BFFFB
+- expected_values:
     RANGER_YAW_RATE_SIG: -0.8
   response: 76805622B0BFFFC
 - expected_values:

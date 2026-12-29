@@ -12,3 +12,9 @@ test_cases:
 - expected_values:
     RANGER_EGR_COOLER_INLET_T: 324.8232
   response: 7E80562056928AB
+- expected_values:
+    RANGER_EGR_COOLER_INLET_T: 331.1256
+  response: '7E8056205692975'
+- expected_values:
+    RANGER_EGR_COOLER_INLET_T: 352.2792
+  response: 7E8056205692C1B

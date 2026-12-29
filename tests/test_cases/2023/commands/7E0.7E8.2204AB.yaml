@@ -1,6 +1,9 @@
 command_id: 7E0.7E8.2204AB
 test_cases:
 - expected_values:
+    RANGER_CYL_2_FUEL_QTY: 3.83999
+  response: 7E8076204AB00077FFF
+- expected_values:
     RANGER_CYL_2_FUEL_QTY: 7.97695
   response: 7E8076204AB000F947A
 - expected_values:
@@ -12,3 +15,9 @@ test_cases:
 - expected_values:
     RANGER_CYL_2_FUEL_QTY: 19.47648
   response: 7E8076204AB00260A3D
+- expected_values:
+    RANGER_CYL_2_FUEL_QTY: 20.29567
+  response: 7E8076204AB0027A3D6
+- expected_values:
+    RANGER_CYL_2_FUEL_QTY: 41.50271
+  response: 7E8076204AB00510F5B

@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     RANGER_AAT_7E0: 26
   response: 7E80462F44642
+- expected_values:
+    RANGER_AAT_7E0: 34
+  response: 7E80462F4464A
