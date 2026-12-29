@@ -7,8 +7,17 @@ test_cases:
     RANGER_VOLUME_FUEL_DES: 16.8125
   response: 7E805621411010D
 - expected_values:
+    RANGER_VOLUME_FUEL_DES: 20.9375
+  response: 7E805621411014F
+- expected_values:
     RANGER_VOLUME_FUEL_DES: 21
   response: '7E8056214110150'
 - expected_values:
     RANGER_VOLUME_FUEL_DES: 23.3125
   response: '7E8056214110175'
+- expected_values:
+    RANGER_VOLUME_FUEL_DES: 40.375
+  response: '7E8056214110286'
+- expected_values:
+    RANGER_VOLUME_FUEL_DES: 41.4375
+  response: '7E8056214110297'

@@ -12,3 +12,12 @@ test_cases:
 - expected_values:
     RANGER_FUEL_T_7E0: 34.17188
   response: 7E805620429088B
+- expected_values:
+    RANGER_FUEL_T_7E0: 43.96875
+  response: 7E8056204290AFE
+- expected_values:
+    RANGER_FUEL_T_7E0: 45.26562
+  response: 7E8056204290B51
+- expected_values:
+    RANGER_FUEL_T_7E0: 45.67188
+  response: 7E8056204290B6B

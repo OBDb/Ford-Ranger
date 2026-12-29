@@ -12,3 +12,12 @@ test_cases:
 - expected_values:
     RANGER_EGR_COOLER_OUTLET_T: 51.6672
   response: 7E80562055D0678
+- expected_values:
+    RANGER_EGR_COOLER_OUTLET_T: 53.664
+  response: 7E80562055D06B8
+- expected_values:
+    RANGER_EGR_COOLER_OUTLET_T: 54.1632
+  response: 7E80562055D06C8
+- expected_values:
+    RANGER_EGR_COOLER_OUTLET_T: 55.5672
+  response: 7E80562055D06F5

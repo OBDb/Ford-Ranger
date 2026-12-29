@@ -7,8 +7,17 @@ test_cases:
     RANGER_BCM_STEER_ANG_ACT: -1.4
   response: 768056233021E6A
 - expected_values:
+    RANGER_BCM_STEER_ANG_ACT: 0.4
+  response: 768056233021E7C
+- expected_values:
+    RANGER_BCM_STEER_ANG_ACT: 1.2
+  response: '768056233021E84'
+- expected_values:
     RANGER_BCM_STEER_ANG_ACT: 1.5
   response: '768056233021E87'
+- expected_values:
+    RANGER_BCM_STEER_ANG_ACT: 1.8
+  response: 768056233021E8A
 - expected_values:
     RANGER_BCM_STEER_ANG_ACT: 15
   response: 768056233021F0E

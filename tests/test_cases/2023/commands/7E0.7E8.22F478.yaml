@@ -11,7 +11,22 @@ test_cases:
     7E8100C62F47803083C
     7E82107CD76E476E4CC
 - expected_values:
+    RANGER_EGT_B1: 37.7
+  response: |-
+    7E8100C62F4780309C1
+    7E82109A576E476E4CC
+- expected_values:
     RANGER_EGT_B1: 37.8
   response: |-
     7E8100C62F478030A9D
     7E8210B5876E476E4CC
+- expected_values:
+    RANGER_EGT_B1: 37.8
+  response: |-
+    7E8100C62F478030AF6
+    7E8210A5976E476E4CC
+- expected_values:
+    RANGER_EGT_B1: 37.9
+  response: |-
+    7E8100C62F478030B2F
+    7E8210B4976E476E4CC

@@ -12,3 +12,9 @@ test_cases:
 - expected_values:
     RANGER_APP1_V: 1.25977
   response: 7E805620914050A
+- expected_values:
+    RANGER_APP1_V: 1.63184
+  response: '7E8056209140687'
+- expected_values:
+    RANGER_APP1_V: 1.81738
+  response: '7E8056209140745'
