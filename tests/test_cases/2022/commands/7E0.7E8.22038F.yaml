@@ -1,8 +1,8 @@
 command_id: 7E0.7E8.22038F
 test_cases:
 - expected_values:
-    RANGER_ECT: 19.46875
-  response: 7E80562038F04DE
+    RANGER_ECT: 19.0625
+  response: 7E80562038F04C4
 - expected_values:
     RANGER_ECT: 44.09375
   response: 7E80562038F0B06
