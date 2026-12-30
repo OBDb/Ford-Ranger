@@ -7,8 +7,8 @@ test_cases:
     RANGER_DIST_DTC_CLR: 14855
   response: 7E80562F4313A07
 - expected_values:
-    RANGER_DIST_DTC_CLR: 27785
-  response: 7E80562F4316C89
-- expected_values:
     RANGER_DIST_DTC_CLR: 27888
   response: 7E80562F4316CF0
+- expected_values:
+    RANGER_DIST_DTC_CLR: 27951
+  response: 7E80562F4316D2F
