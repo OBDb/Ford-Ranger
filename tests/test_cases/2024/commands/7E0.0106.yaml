@@ -104,6 +104,11 @@ test_cases:
     SHRTFT1: 0
   response: |-
     7E803410680
+    7E803410680
+- expected_values:
+    SHRTFT1: 0
+  response: |-
+    7E803410680
     7E803410D00
     7E804415E0019
     7E806419D000D000D
