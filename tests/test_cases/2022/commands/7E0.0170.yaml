@@ -16,6 +16,34 @@ test_cases:
   response: "7E8 10 0C 41 70 07 0C D6 0C \n7E8 21 F3 00 00 00 00 05 CC "
 - expected_values:
     BP_A: BP_A_OL
+    BP_A_ACT: 127.875
+    BP_A_ACT_SUP: 1
+    BP_A_CMD: 120.28125
+    BP_A_CMD_SUP: 1
+    BP_A_SUP: 1
+    BP_B: BP_B_CL
+    BP_B_ACT: 0
+    BP_B_ACT_SUP: 0
+    BP_B_CMD: 0
+    BP_B_CMD_SUP: 0
+    BP_B_SUP: 0
+  response: "7E8 10 0C 41 70 07 0F 09 0F \n7E8 21 FC 00 00 00 00 09 CC "
+- expected_values:
+    BP_A: BP_A_CL
+    BP_A_ACT: 155.78125
+    BP_A_ACT_SUP: 1
+    BP_A_CMD: 142.09375
+    BP_A_CMD_SUP: 1
+    BP_A_SUP: 1
+    BP_B: BP_B_CL
+    BP_B_ACT: 0
+    BP_B_ACT_SUP: 0
+    BP_B_CMD: 0
+    BP_B_CMD_SUP: 0
+    BP_B_SUP: 0
+  response: "7E8 10 0C 41 70 07 11 C3 13 \n7E8 21 79 00 00 00 00 0A CC "
+- expected_values:
+    BP_A: BP_A_OL
     BP_A_ACT: 101.28125
     BP_A_ACT_SUP: 1
     BP_A_CMD: 60

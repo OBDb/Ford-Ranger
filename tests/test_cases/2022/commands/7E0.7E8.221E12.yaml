@@ -1,6 +1,9 @@
 command_id: 7E0.7E8.221E12
 test_cases:
 - expected_values:
+    RANGER_GEAR: '3'
+  response: '7E8 04 62 1E 12 03 '
+- expected_values:
     RANGER_GEAR: '8'
   response: '7E8 04 62 1E 12 08 '
 - expected_values:
@@ -11,6 +14,11 @@ test_cases:
   response: |-
     7E804621E1205
     7E904621E1205
+- expected_values:
+    RANGER_GEAR: '7'
+  response: |-
+    7E804621E1207
+    7E904621E1207
 - expected_values:
     RANGER_GEAR: '10'
   response: 7E804621E120A
