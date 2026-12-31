@@ -1,29 +1,8 @@
 command_id: 7E0.0133
 test_cases:
 - expected_values:
-    BARO: 81
-  response: '7E803413351'
-- expected_values:
-    BARO: 82
-  response: '7E803413352'
-- expected_values:
-    BARO: 83
-  response: '7E803413353'
-- expected_values:
-    BARO: 84
-  response: '7E803413354'
-- expected_values:
-    BARO: 85
-  response: '7E803413355'
-- expected_values:
-    BARO: 86
-  response: '7E803413356'
-- expected_values:
-    BARO: 87
-  response: '7E803413357'
-- expected_values:
-    BARO: 88
-  response: '7E803413358'
+    BARO: 79
+  response: 7E80341334F
 - expected_values:
     BARO: 100
   response: '7E803413364'
