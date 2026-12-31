@@ -4,6 +4,9 @@ test_cases:
     ODO: 103269.5
   response: '7E8 06 41 A6 00 0F C1 F7 '
 - expected_values:
+    ODO: 103350.8
+  response: '7E8 06 41 A6 00 0F C5 24 '
+- expected_values:
     ODO: 41167.9
   response: 7E80641A60006481F
 - expected_values:

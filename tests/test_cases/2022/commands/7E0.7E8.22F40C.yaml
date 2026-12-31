@@ -7,6 +7,15 @@ test_cases:
     RANGER_RPM: 770.5
   response: '7E8 05 62 F4 0C 0C 0A '
 - expected_values:
+    RANGER_RPM: 822.5
+  response: "7E8 05 62 F4 0C 0C DA \n7E9 05 62 F4 0C 0C D8 "
+- expected_values:
+    RANGER_RPM: 1247.5
+  response: "7E8 05 62 F4 0C 13 7E \n7E9 05 62 F4 0C 13 80 "
+- expected_values:
+    RANGER_RPM: 1478
+  response: '7E8 05 62 F4 0C 17 18 '
+- expected_values:
     RANGER_RPM: 0
   response: 7E80562F40C0000
 - expected_values:
