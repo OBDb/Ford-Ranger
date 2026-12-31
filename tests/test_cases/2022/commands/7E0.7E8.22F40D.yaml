@@ -7,8 +7,16 @@ test_cases:
     RANGER_VSS: 6
   response: "7E8 04 62 F4 0D 06 \n7E9 04 62 F4 0D 07 "
 - expected_values:
+    RANGER_VSS: 40
+  response: '7E8 04 62 F4 0D 28 '
+- expected_values:
     RANGER_VSS: 0
   response: 7E80462F40D00
+- expected_values:
+    RANGER_VSS: 17
+  response: |-
+    7E80462F40D11
+    7E90462F40D11
 - expected_values:
     RANGER_VSS: 98
   response: 7E80462F40D62

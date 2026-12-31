@@ -1,6 +1,9 @@
 command_id: 7E0.7E8.224195
 test_cases:
 - expected_values:
+    RANGER_DTE_DISP: 132.2
+  response: '7E8 05 62 41 95 05 2A '
+- expected_values:
     RANGER_DTE_DISP: 264.6
   response: '7E8 05 62 41 95 0A 56 '
 - expected_values:
