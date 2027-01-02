@@ -10,5 +10,5 @@ test_cases:
     RANGER_ODO_7E0: 90112
   response: 7E80662DD01016000
 - expected_values:
-    RANGER_ODO_7E0: 90881
-  response: 7E80662DD01016301
+    RANGER_ODO_7E0: 91136
+  response: 7E80662DD01016400
