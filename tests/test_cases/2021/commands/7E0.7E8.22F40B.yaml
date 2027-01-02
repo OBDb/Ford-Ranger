@@ -4,5 +4,5 @@ test_cases:
     RANGER_MAP: 6.81683
   response: 7E80462F40B2F
 - expected_values:
-    RANGER_MAP: 32.7788
-  response: 7E80462F40BE2
+    RANGER_MAP: 33.21392
+  response: 7E80462F40BE5

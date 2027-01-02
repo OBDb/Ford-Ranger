@@ -4,12 +4,12 @@ test_cases:
     RANGER_EGT_B1: 139.6
   response: |-
     7E8100C62F478070408
-    7E82104E60361000000
+    7E82104E6033B000000
 - expected_values:
     RANGER_EGT_B1: 139.6
   response: |-
     7E8100C62F4780704E6
-    7E82105C80440000000
+    7E821058C0440000000
 - expected_values:
     RANGER_EGT_B1: 139.7
   response: |-

@@ -4,11 +4,11 @@ test_cases:
     RANGER_ECT: 31.85938
   response: 7E80562038F07F7
 - expected_values:
+    RANGER_ECT: 36.0625
+  response: 7E80562038F0904
+- expected_values:
     RANGER_ECT: 51.96875
   response: 7E80562038F0CFE
-- expected_values:
-    RANGER_ECT: 56.0625
-  response: 7E80562038F0E04
 - expected_values:
     RANGER_ECT: 96.17188
   response: 7E80562038F180B
